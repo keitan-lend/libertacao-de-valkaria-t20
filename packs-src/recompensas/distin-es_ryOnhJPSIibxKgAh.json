@@ -1,0 +1,16 @@
+{
+  "_id": "ryOnhJPSIibxKgAh",
+  "name": "Distinções",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100,
+  "color": "#6b0606",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!folders!ryOnhJPSIibxKgAh"
+}

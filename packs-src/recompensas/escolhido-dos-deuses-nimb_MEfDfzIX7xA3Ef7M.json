@@ -1,0 +1,379 @@
+{
+  "_id": "MEfDfzIX7xA3Ef7M",
+  "name": "Escolhido dos Deuses (Nimb)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [
+    {
+      "_id": "zToGsXA8YxXUlifh",
+      "name": "Caos: +2 Força (1 PM)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.for.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!MEfDfzIX7xA3Ef7M.zToGsXA8YxXUlifh"
+    },
+    {
+      "_id": "58Z1SumCqOgAW0D9",
+      "name": "Caos: +2 Destreza (1 PM)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.des.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!MEfDfzIX7xA3Ef7M.58Z1SumCqOgAW0D9"
+    },
+    {
+      "_id": "Eo9jdNiNhw8Z13la",
+      "name": "Caos: +2 Constituição (1 PM)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.con.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!MEfDfzIX7xA3Ef7M.Eo9jdNiNhw8Z13la"
+    },
+    {
+      "_id": "IGzX5NxBOBetL0SG",
+      "name": "Caos: +2 Inteligência (1 PM)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.int.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!MEfDfzIX7xA3Ef7M.IGzX5NxBOBetL0SG"
+    },
+    {
+      "_id": "FMUXmLsS1AgUmcLe",
+      "name": "Caos: +2 Sabedoria (1 PM)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.sab.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!MEfDfzIX7xA3Ef7M.FMUXmLsS1AgUmcLe"
+    },
+    {
+      "_id": "22AG3XoKkGUgLBkj",
+      "name": "Caos: +2 Carisma (1 PM)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.car.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!MEfDfzIX7xA3Ef7M.22AG3XoKkGUgLBkj"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Uma característica estética de seu corpo se altera de tempos em tempos. Pode ser a cor dos seus cabelos ou olhos, uma marca ou tatuagem na pele, ou mesmo sua própria voz. Além disso, você pode gastar 1 PM para receber +2 em um atributo, determinado aleatoriamente ao usar este poder, até o fim da cena (esse aumento não oferece PV, PM ou perícias adicionais). Você pode usar este poder múltiplas vezes na mesma cena, mas bônus no mesmo atributo não são cumulativos.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 190",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!MEfDfzIX7xA3Ef7M"
+}

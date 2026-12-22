@@ -1,0 +1,36 @@
+{
+  "_id": "NBnLFf4Iygp5YFEu",
+  "name": "Lá Onde Não Há Horizonte",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "P2MenP6d3zNDCn9n",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Mesmo onde o conceito de terreno não existe, você é capaz de encontrar seu caminho.</p><p>Você recebe +5 em testes de resistência contra efeitos da Tormenta, suas criaturas e devotos de Aharadak. Além disso, sempre que perde PM por um efeito (como Insanidade da Tormenta), essa perda é reduzida em –1 PM; para cada dois outros poderes de andarilho do horizonte que possuir, a perda é reduzida em –1 adicional. Este poder conta como Domínio de Terreno (área de Tormenta). Pré-requisitos: Ter sobrevivido a uma incursão em uma área de Tormenta, quatro outros poderes de Andarilho do Horizonte.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 185",
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Horizonte",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!NBnLFf4Iygp5YFEu"
+}

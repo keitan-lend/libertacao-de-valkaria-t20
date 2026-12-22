@@ -1,0 +1,36 @@
+{
+  "_id": "d65NfQTpaWqn7AOM",
+  "name": "Escolhido dos Deuses (Kallyadranoch)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Uma parte de seu corpo possui escamas em um padrão de cores à sua escolha. Além disso, você aprende e pode lançar uma magia de 1º círculo de ácido, eletricidade, fogo, frio, luz ou trevas a sua escolha (atributo-chave Carisma). Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 189",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!d65NfQTpaWqn7AOM"
+}

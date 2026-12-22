@@ -1,0 +1,94 @@
+{
+  "_id": "5iHnkLKohbnbKk0K",
+  "name": "Escolhido dos Deuses (Aharadak)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [
+    {
+      "_id": "eqw1VO87FiMwTT0K",
+      "name": "Imunidade a metamorfose",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.ic.value",
+            "value": "metamorfose",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!5iHnkLKohbnbKk0K.eqw1VO87FiMwTT0K"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Você possui alterações físicas grotescas, semelhantes às de um lefou ( Tormenta20 , p. 24). Você se torna imune a metamorfose e recebe +2 em uma perícia a sua escolha (não cumulativo com a habilidade Deformidade dos lefou). Este poder conta como um poder da Tormenta.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 189",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!5iHnkLKohbnbKk0K"
+}

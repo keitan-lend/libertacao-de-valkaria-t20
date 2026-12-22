@@ -1,0 +1,36 @@
+{
+  "_id": "y1RacuNjxNKq0qxh",
+  "name": "Escolhido dos Deuses (Glórienn)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Você possui uma perfeição que quase se iguala à dos elfos. Você recebe +2 em testes de perícias baseadas em Carisma contra não elfos e, uma vez por cena, se passar em um teste de perícia baseada em Carisma, recebe 2 PM temporários.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 189",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!y1RacuNjxNKq0qxh"
+}

@@ -1,0 +1,108 @@
+{
+  "_id": "cmfUeEK3obP0c4IK",
+  "name": "Escolhido dos Deuses (Marah)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [
+    {
+      "_id": "Np3XXTQh7dBAhRZj",
+      "name": "Graça celestial",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.ades.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atua.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!cmfUeEK3obP0c4IK.Np3XXTQh7dBAhRZj"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Sua aparência, sua voz e seus movimentos são dotados de beleza e graça celestiais. Você recebe +2 em Adestramento, Atuação e Diplomacia. Além disso, você emana uma aura de calmaria de 9m de raio; criaturas nessa área sofrem –2 em testes de ataque e rolagens de dano.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 190",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!cmfUeEK3obP0c4IK"
+}

@@ -1,0 +1,685 @@
+{
+  "_id": "yXMrcDn6pNHRlere",
+  "name": "Domínio de Terreno",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "P2MenP6d3zNDCn9n",
+  "effects": [
+    {
+      "_id": "llhR1ZFS7RoeE8QA",
+      "name": "Domínio de Terreno: Aquático",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.swim.base",
+            "value": 9,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.llhR1ZFS7RoeE8QA"
+    },
+    {
+      "_id": "afoUXtuYu37xIv5K",
+      "name": "Domínio de Terreno: Ártico",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.frio.bonus",
+            "value": 5,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.afoUXtuYu37xIv5K"
+    },
+    {
+      "_id": "gs19Poht1FSg0lM9",
+      "name": "Domínio de Terreno: Colina",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.ataque.geral",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.gs19Poht1FSg0lM9"
+    },
+    {
+      "_id": "du27IVoHv9t1ESFL",
+      "name": "Domínio de Terreno: Deserto",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.fogo.bonus",
+            "value": 5,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "cansaco",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.du27IVoHv9t1ESFL"
+    },
+    {
+      "_id": "IvAUOVfIj78tWKx0",
+      "name": "Domínio de Terreno: Floresta",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.furt.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.IvAUOVfIj78tWKx0"
+    },
+    {
+      "_id": "lZu4symRwzfk2j78",
+      "name": "Domínio de Terreno: Montanha",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.eletricidade.bonus",
+            "value": 5,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.movement.climb.base",
+            "value": 9,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.lZu4symRwzfk2j78"
+    },
+    {
+      "_id": "xd77EKZIghpRV6sL",
+      "name": "Domínio de Terreno: Pântano",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.acido.bonus",
+            "value": 5,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.xd77EKZIghpRV6sL"
+    },
+    {
+      "_id": "HWiPFtY29ArJSCjK",
+      "name": "Domínio de Terreno: Planície",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.atle.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.movement.walk.base",
+            "value": 3,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.HWiPFtY29ArJSCjK"
+    },
+    {
+      "_id": "JlCXGZ1K1sFG7asH",
+      "name": "Domínio de Terreno: Subterrâneo",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.sentidos.value",
+            "value": "escuro",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.JlCXGZ1K1sFG7asH"
+    },
+    {
+      "_id": "9PrtxpQ3hgUWd76B",
+      "name": "Domínio de Terreno: Urbano",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.psiquico.bonus",
+            "value": 5,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.9PrtxpQ3hgUWd76B"
+    },
+    {
+      "_id": "cLB8Vc9FIYp1umvb",
+      "name": "Arma gélida (Ártico)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6[frio]",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!yXMrcDn6pNHRlere.cLB8Vc9FIYp1umvb"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Outros exploradores conhecem determinados tipos de terreno. O andarilho do horizonte os domina.</p><p>Escolha dois entre os tipos de terreno descritos a seguir. Você recebe os benefícios dos terrenos escolhidos mesmo que não esteja em terreno deste tipo. Você pode escolher este poder outras vezes para terrenos diferentes.</p><p>• Aquático. Você recebe deslocamento de natação 9m e ignora a penalidade de armadura para nadar. Se já possui deslocamento de natação, ele aumenta em +3m.</p><p>• Ártico. Você recebe redução de frio 5 e pode gastar 1 PM para fazer uma arma que esteja empunhando causar +1d6 pontos de dano por frio até o fim da cena.</p><p>• Colina. Você recebe +2 em testes de ataque e, se estiver em posição elevada em relação a outras criaturas, recebe +2 na Defesa contra elas.</p><p>• Deserto. Você recebe redução de fogo 5 e imunidade a cansaço.</p><p>• Floresta. Você recebe +2 em Furtividade e, quando está sob cobertura, recebe camuflagem leve.</p><p>• Montanha. Você recebe redução de eletricidade 5 e deslocamento de escalada 9m. Se já possui deslocamento de escalada, ele aumenta em +3m.</p><p>• Pântano. Você recebe redução de ácido 5 e resistência a veneno +5.</p><p>• Planície. Você recebe +2 em Atletismo e deslocamento +3m.</p><p>• Subterrâneo. Você recebe visão no escuro. Se já possuir esta habilidade, seu alcance aumenta para médio.</p><p>• Urbano. Você recebe redução de psíquico 5 e pode usar Sobrevivência no lugar de Diplomacia e Investigação.</p><p>Pré-requisitos: treinado em Conhecimento, Fortitude e Sobrevivência.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 184–185",
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Horizonte",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!yXMrcDn6pNHRlere"
+}

@@ -1,0 +1,42 @@
+name: Release
+
+# Para publicar: git tag v0.1.0 && git push --tags
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compilar compêndios (packs-src -> packs)
+        run: python3 scripts/build-packs.py
+
+      - name: Atualizar module.json (versão e URLs a partir da tag)
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          VERSION="${TAG#v}"
+          REPO_URL="https://github.com/${GITHUB_REPOSITORY}"
+          jq --arg v "$VERSION" \
+             --arg url "$REPO_URL" \
+             --arg mf "$REPO_URL/releases/latest/download/module.json" \
+             --arg dl "$REPO_URL/releases/download/$TAG/module.zip" \
+             '.version=$v | .url=$url | .bugs=($url+"/issues") | .manifest=$mf | .download=$dl' \
+             module.json > module.tmp && mv module.tmp module.json
+          cat module.json
+
+      - name: Montar module.zip
+        run: zip -r module.zip module.json README.md packs assets
+
+      - name: Publicar release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            module.json
+            module.zip

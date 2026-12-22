@@ -1,0 +1,16 @@
+{
+  "_id": "A2dvFRcyAXDTHLLv",
+  "name": "Cavaleiro Libertador",
+  "type": "Item",
+  "folder": "ryOnhJPSIibxKgAh",
+  "sorting": "m",
+  "sort": 0,
+  "color": "#6b0606",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!folders!A2dvFRcyAXDTHLLv"
+}

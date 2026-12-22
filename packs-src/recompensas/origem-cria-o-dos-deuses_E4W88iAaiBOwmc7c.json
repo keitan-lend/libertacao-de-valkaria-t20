@@ -1,0 +1,16 @@
+{
+  "_id": "E4W88iAaiBOwmc7c",
+  "name": "Origem: Criação dos Deuses",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200,
+  "color": "#6b0606",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!folders!E4W88iAaiBOwmc7c"
+}

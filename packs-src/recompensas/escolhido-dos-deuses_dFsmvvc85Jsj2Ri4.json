@@ -1,0 +1,16 @@
+{
+  "_id": "dFsmvvc85Jsj2Ri4",
+  "name": "Escolhido dos Deuses",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300,
+  "color": "#6b0606",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!folders!dFsmvvc85Jsj2Ri4"
+}

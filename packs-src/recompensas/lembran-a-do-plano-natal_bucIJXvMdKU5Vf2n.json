@@ -1,0 +1,30 @@
+{
+  "_id": "bucIJXvMdKU5Vf2n",
+  "name": "Lembrança do Plano Natal",
+  "type": "equipamento",
+  "img": "icons/svg/sun.svg",
+  "folder": "E4W88iAaiBOwmc7c",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Itens. Uma lembrança de seu plano natal (funciona como um símbolo sagrado do deus escolhido).</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 189",
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 0,
+    "preco": 0
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!bucIJXvMdKU5Vf2n"
+}

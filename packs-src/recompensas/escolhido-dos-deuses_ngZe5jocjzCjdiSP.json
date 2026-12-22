@@ -1,0 +1,36 @@
+{
+  "_id": "ngZe5jocjzCjdiSP",
+  "name": "Escolhido dos Deuses",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Escolha um deus maior (ou veja o quadro da p. 190). Você recebe os traços de aparência e o benefício listado para o deus que o escolheu. Pré-requisito: origem Criação dos Deuses ou ter prestado um serviço de grande importância que tenha atraído a atenção do deus escolhido.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 189",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!ngZe5jocjzCjdiSP"
+}

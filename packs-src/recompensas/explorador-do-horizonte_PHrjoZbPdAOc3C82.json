@@ -1,0 +1,36 @@
+{
+  "_id": "PHrjoZbPdAOc3C82",
+  "name": "Explorador do Horizonte",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "P2MenP6d3zNDCn9n",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>O andarilho do horizonte aprende a combinar seu domínio sobre os mais variados terrenos com seu conhecimento de explorador do mundo natural.</p><p>Quando está em um terreno para o qual possua Domínio de Terreno e Explorador, o bônus fornecido por Explorador se aplica a todos os seus testes de perícia e aumenta em +1 para cada dois outros poderes de Andarilho do Horizonte que você possui. Pré-requisitos: Domínio de Terreno, Explorador.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 185",
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Horizonte",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!PHrjoZbPdAOc3C82"
+}

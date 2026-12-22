@@ -1,0 +1,36 @@
+{
+  "_id": "hCHIzcPm2JxMTVkc",
+  "name": "Por Valkaria!",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "A2dvFRcyAXDTHLLv",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>O cavaleiro libertador possui fé suficiente para partilhar com seus aliados.</p><p>Você pode gastar uma ação padrão e 2 PM para compartilhar uma bênção de Valkaria. Escolha um poder concedido de Valkaria que você possua e qualquer número de aliados em alcance curto. Esses aliados recebem o poder escolhido até o fim da cena (o efeito também termina se você perder o poder concedido). Pré-requisito:</p><p>Habilidade de Herói.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 187",
+    "tipo": "distincao",
+    "subtipo": "Cavaleiro Libertador",
+    "ativacao": {
+      "custo": 2,
+      "condicao": "",
+      "execucao": "standard",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!hCHIzcPm2JxMTVkc"
+}

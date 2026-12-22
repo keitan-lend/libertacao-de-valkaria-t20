@@ -1,0 +1,101 @@
+{
+  "_id": "YoQhds1DVqzLUf5O",
+  "name": "Desafiar o Perigo",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "A2dvFRcyAXDTHLLv",
+  "effects": [
+    {
+      "_id": "thOR6fapewfjSfDq",
+      "name": "Desafiar o Perigo (em desvantagem)",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.geral",
+            "value": 1,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": 1,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!YoQhds1DVqzLUf5O.thOR6fapewfjSfDq"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Quanto mais poderoso o inimigo, maior a confiança do cavaleiro em vencê-lo.</p><p>Você recebe +1 em testes de perícia e na Defesa quando luta em desvantagem (contra um grupo pelo menos duas vezes maior que o seu) ou quando combate sozinho um adversário de ND igual ou superior ao seu nível. Esses bônus aumentam em +1 para cada dois outros poderes de cavaleiro libertador que você possui. Pré-requisitos: Coragem Total, Inspirar Bravura.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 186–187",
+    "tipo": "distincao",
+    "subtipo": "Cavaleiro Libertador",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!YoQhds1DVqzLUf5O"
+}

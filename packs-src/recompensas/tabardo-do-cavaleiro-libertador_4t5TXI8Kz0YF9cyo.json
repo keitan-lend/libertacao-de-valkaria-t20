@@ -1,0 +1,30 @@
+{
+  "_id": "4t5TXI8Kz0YF9cyo",
+  "name": "Tabardo do Cavaleiro Libertador",
+  "type": "equipamento",
+  "img": "icons/svg/shield.svg",
+  "folder": "A2dvFRcyAXDTHLLv",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Você recebe um tabardo aprimorado com as cores da Ordem, que conta também como um símbolo sagrado de Valkaria. Se usado em conjunto com uma armadura, ele não conta em seu limite de itens vestidos.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 186",
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 0,
+    "preco": 0
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!4t5TXI8Kz0YF9cyo"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "INlNn3NLCzIaV6H9",
+  "name": "Já Vi de Tudo",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "P2MenP6d3zNDCn9n",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Em suas andanças, o andarilho do horizonte entra em contato com tudo que o universo tem a mostrar.</p><p>Você pode usar Sobrevivência para identificar qualquer tipo de criatura como uma ação de movimento (em vez de padrão). Além disso, aprende e pode lançar Suporte Ambiental . Caso aprenda novamente a magia, seu custo diminui em –1 PM. Pré-requisito: Domínio de Terreno.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 185",
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Horizonte",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!INlNn3NLCzIaV6H9"
+}

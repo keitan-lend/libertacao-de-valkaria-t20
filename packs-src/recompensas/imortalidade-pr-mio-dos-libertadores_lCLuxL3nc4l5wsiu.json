@@ -1,0 +1,122 @@
+{
+  "_id": "lCLuxL3nc4l5wsiu",
+  "name": "Imortalidade (Prêmio dos Libertadores)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "OouuJYYenQvEZRiP",
+  "effects": [
+    {
+      "_id": "QgekKL5PFBBixhJd",
+      "name": "Imortalidade",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.ic.value",
+            "value": "cansaco",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "fatigado",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "exausto",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "metabolismo",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "envenenado",
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!lCLuxL3nc4l5wsiu.QgekKL5PFBBixhJd"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Imortalidade. Ironicamente, conceder esta recompensa é simples para a deusa. O personagem recebe Imunidade a acertos críticos, cansaço, efeitos de metabolismo e veneno e a habilidade Maior que a Morte (veja Ameaças de Arton , p. 17). No entanto, ainda pode ser morto de formas violentas ou ser vítima de outros efeitos ainda mais perigosos.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 181",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!lCLuxL3nc4l5wsiu"
+}

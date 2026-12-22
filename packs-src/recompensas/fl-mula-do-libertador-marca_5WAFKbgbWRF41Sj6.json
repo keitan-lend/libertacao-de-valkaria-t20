@@ -1,0 +1,36 @@
+{
+  "_id": "5WAFKbgbWRF41Sj6",
+  "name": "Flâmula do Libertador (Marca)",
+  "type": "poder",
+  "img": "icons/svg/tower-flag.svg",
+  "folder": "A2dvFRcyAXDTHLLv",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>O estandarte da Ordem dos Cavaleiros Libertadores inspira otimismo e evolução.</p><p>Você recebe um tabardo aprimorado com as cores da Ordem, que conta também como um símbolo sagrado de Valkaria. Se usado em conjunto com uma armadura, ele não conta em seu limite de itens vestidos.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 186",
+    "tipo": "distincao",
+    "subtipo": "Cavaleiro Libertador",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!5WAFKbgbWRF41Sj6"
+}

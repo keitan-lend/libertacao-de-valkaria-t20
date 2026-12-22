@@ -1,0 +1,4 @@
+packs/
+*.pdf
+originais/
+__pycache__/

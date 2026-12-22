@@ -1,0 +1,36 @@
+{
+  "_id": "QMC8mTczcXL6xb4Q",
+  "name": "Campeão da Deusa",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "A2dvFRcyAXDTHLLv",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Sua devoção pode ser ouvida por Valkaria em momentos de necessidade.</p><p>Você pode gastar uma ação de movimento e 2 PM para receber um poder concedido de Valkaria até o fim da cena ou até usar este poder novamente. Pré-requisitos: treinado em Religião, Inspirar Bravura.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 186",
+    "tipo": "distincao",
+    "subtipo": "Cavaleiro Libertador",
+    "ativacao": {
+      "custo": 2,
+      "condicao": "",
+      "execucao": "move",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!QMC8mTczcXL6xb4Q"
+}

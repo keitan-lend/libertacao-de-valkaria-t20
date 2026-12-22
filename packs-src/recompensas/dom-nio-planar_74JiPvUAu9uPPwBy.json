@@ -1,0 +1,36 @@
+{
+  "_id": "74JiPvUAu9uPPwBy",
+  "name": "Domínio Planar",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "P2MenP6d3zNDCn9n",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>O andarilho do horizonte encontra meios para chegar em qualquer lugar, mesmo que seja fora de Arton.</p><p>Você aprende e pode lançar a magia Salto Dimensional . Além disso, se estiver em um terreno para o qual possua Domínio de Terreno, pode gastar oito horas para procurar um atalho para um plano específico. Faça um teste de Sobrevivência (CD 30); se passar, pode lançar Viagem Planar com esse destino. Pré-requisitos: três outros poderes de andarilho do horizonte.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 185",
+    "tipo": "distincao",
+    "subtipo": "Andarilho do Horizonte",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!74JiPvUAu9uPPwBy"
+}

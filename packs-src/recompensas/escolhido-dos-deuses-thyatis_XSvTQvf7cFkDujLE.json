@@ -1,0 +1,36 @@
+{
+  "_id": "XSvTQvf7cFkDujLE",
+  "name": "Escolhido dos Deuses (Thyatis)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/poderes/origem.webp",
+  "folder": "dFsmvvc85Jsj2Ri4",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Seus cabelos são vermelhos e ondulados, como chamas crepitantes. Você aprende e pode lançar Orientação , mas apenas em você. Se aprender novamente esta magia, seu custo é reduzido em –1 PM.</p>",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria, p. 191",
+    "tipo": "geral",
+    "subtipo": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": []
+  },
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+  },
+  "_key": "!items!XSvTQvf7cFkDujLE"
+}
