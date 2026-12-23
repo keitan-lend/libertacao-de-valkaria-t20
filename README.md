@@ -5,7 +5,7 @@ Material de apoio da campanha para Foundry v14 com o sistema Tormenta20 1.6.7. N
 > [!IMPORTANT]
 > **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
 > Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
-> Este módulo não substitui as revistas — seja um apoiador em https://site.jamboeditora.com.br/dragao-brasil/.
+> Este módulo não substitui o livro.
 >
 > **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
 
