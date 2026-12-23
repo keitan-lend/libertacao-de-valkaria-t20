@@ -4,7 +4,7 @@
  "name": "03 - Desafio de Glórienn",
  "img": "modules/libertacao-de-valkaria-t20/assets/capa.webp",
  "caption": "A Libertação de Valkaria - Desafio de Glórienn",
- "description": "<p>Desafio para personagens de 1º nível.</p>",
+ "description": "<p>Desafio de Glórienn.</p>",
  "folder": null,
  "sort": 300000,
  "actors": [
@@ -3320,7 +3320,120 @@
      "name": "Marcar Inimigo",
      "type": "poder",
      "img": "systems/tormenta20/icons/poderes/combate.webp",
-     "effects": [],
+     "effects": [
+      {
+       "_id": "TjX79oPXCWoB3abS",
+       "name": "Inimigo marcado +1d4",
+       "img": "systems/tormenta20/icons/poderes/combate.webp",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "origin": null,
+       "tint": "#ffffff",
+       "statuses": [],
+       "sort": 0,
+       "flags": {},
+       "description": "",
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d4",
+          "type": "add",
+          "priority": null,
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": null,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+         "type": null,
+         "itemType": []
+        }
+       },
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "z5F0XqP1ifpHntBw",
+       "name": "Goblinoide marcado +1d8",
+       "img": "systems/tormenta20/icons/poderes/combate.webp",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "origin": null,
+       "tint": "#ffffff",
+       "statuses": [],
+       "sort": 0,
+       "flags": {},
+       "description": "",
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d8",
+          "type": "add",
+          "priority": null,
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": null,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+         "type": null,
+         "itemType": []
+        }
+       },
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
      "folder": null,
      "sort": 0,
      "flags": {},
@@ -4558,7 +4671,7 @@
    "_id": "kuYUQhz6sQxOy8MW",
    "name": "Sharin, Guardiã de Glórienn",
    "type": "npc",
-   "img": "modules/libertacao-de-valkaria-t20/assets/desafio-03/tokens/sharin.webp",
+   "img": "modules/libertacao-de-valkaria-t20/assets/desafio-03/tokens/sharin-guardia-de-glorienn.webp",
    "system": {
     "atributos": {
      "for": {
@@ -7240,7 +7353,7 @@
      "priority": 0
     },
     "texture": {
-     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/tokens/sharin.webp",
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/tokens/sharin-guardia-de-glorienn.webp",
      "tint": "#ffffff",
      "scaleX": 1.2,
      "scaleY": 1.2,
@@ -7441,8 +7554,8 @@
  ],
  "journal": [
   {
-   "_id": "NkkrcRPeQblV41i4",
-   "name": "Mapa numerado (Mestre)",
+   "_id": "nga4ijNaQv4ONjVY",
+   "name": "Mapa numerado 1 (Mestre)",
    "folder": "RPav9LLhyaEfsjxh",
    "sort": 100000,
    "ownership": {
@@ -7456,8 +7569,8 @@
    },
    "pages": [
     {
-     "_id": "JaCg6HboKmT08vKS",
-     "name": "Mapa numerado (Mestre)",
+     "_id": "n4mR4uA1TAt3qGXf",
+     "name": "Mapa numerado 1 (Mestre)",
      "type": "image",
      "title": {
       "show": true,
@@ -7473,7 +7586,7 @@
       "controls": true,
       "volume": 0.5
      },
-     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/handouts/mapa-numerado.webp",
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/handouts/mapa-numerado-1.webp",
      "system": {},
      "sort": 0,
      "ownership": {
@@ -7489,8 +7602,8 @@
    ]
   },
   {
-   "_id": "qhVNJ9drhHpMqYOU",
-   "name": "Elfa da masmorra",
+   "_id": "BVjmdKMdFp2Wo529",
+   "name": "Arte 1 - Glórienn",
    "folder": "RPav9LLhyaEfsjxh",
    "sort": 200000,
    "ownership": {
@@ -7504,8 +7617,8 @@
    },
    "pages": [
     {
-     "_id": "nsK1aFEqpJ5ZU97Z",
-     "name": "Elfa da masmorra",
+     "_id": "eAKcCn5fPRadkSuV",
+     "name": "Arte 1 - Glórienn",
      "type": "image",
      "title": {
       "show": true,
@@ -7521,7 +7634,7 @@
       "controls": true,
       "volume": 0.5
      },
-     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/handouts/elfa.webp",
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/handouts/arte-1.webp",
      "system": {},
      "sort": 0,
      "ownership": {
@@ -7537,8 +7650,8 @@
    ]
   },
   {
-   "_id": "pIiyWz3psDRzC9am",
-   "name": "Sharin, a guardiã",
+   "_id": "DiMoBWf25pBaAwVf",
+   "name": "Arte 2 - Glórienn",
    "folder": "RPav9LLhyaEfsjxh",
    "sort": 300000,
    "ownership": {
@@ -7552,8 +7665,8 @@
    },
    "pages": [
     {
-     "_id": "7ERG7RHOyg70AggR",
-     "name": "Sharin, a guardiã",
+     "_id": "e2gFiFdieFVML7iU",
+     "name": "Arte 2 - Glórienn",
      "type": "image",
      "title": {
       "show": true,
@@ -7569,7 +7682,7 @@
       "controls": true,
       "volume": 0.5
      },
-     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/handouts/sharin.webp",
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-03/handouts/arte-2.webp",
      "system": {},
      "sort": 0,
      "ownership": {

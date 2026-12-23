@@ -1,0 +1,6992 @@
+{
+ "_id": "WpxJcTZzUMPgGkS5",
+ "_key": "!adventures!WpxJcTZzUMPgGkS5",
+ "name": "07 - Desafio de Tenebra",
+ "img": "modules/libertacao-de-valkaria-t20/assets/capa.webp",
+ "caption": "A Libertação de Valkaria - Desafio de Tenebra",
+ "description": "<p>Desafio de Tenebra.</p>",
+ "folder": null,
+ "sort": 700000,
+ "actors": [
+  {
+   "_id": "9liwCJkvsCOwTA10",
+   "name": "Hayasha",
+   "type": "npc",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 4,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 20,
+     "pv": {
+      "value": 160,
+      "min": -500,
+      "max": 160,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 18,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 18,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "5",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "",
+      "public": ""
+     },
+     "raca": "Morto-vivo",
+     "tipo": "mon",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "incorpóreo; resistência a magia +2",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Toque espectral +15 (2d8+22 trevas). Aura Antinatural Animais em um raio de 9m podem perceber a presença antinatural de Hayasha. Eles não se aproximam voluntariamente e ficam apavorados caso sejam forçados, até deixarem a área de efeito.",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "value": 4,
+      "atributo": "con",
+      "outros": 1,
+      "treinado": true
+     },
+     "furt": {
+      "value": 8,
+      "atributo": "des",
+      "outros": 2,
+      "treinado": true
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "value": 8,
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true
+     },
+     "inti": {
+      "value": 9,
+      "atributo": "car",
+      "outros": 4,
+      "treinado": true
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "value": 5,
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "value": 8,
+      "atributo": "des",
+      "outros": 5,
+      "treinado": true
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "value": 5,
+      "atributo": "sab",
+      "outros": 10,
+      "treinado": true
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    },
+    "name": "Hayasha ND 5"
+   },
+   "items": [
+    {
+     "name": "Toque espectral",
+     "type": "arma",
+     "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 100000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Toque espectral</section>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+      "equipado": 1,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0.5,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 2,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          null,
+          "",
+          ""
+         ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d8+22",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 19,
+      "criticoX": 2,
+      "alcance": "short",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": true,
+       "dst": false,
+       "dup": false,
+       "mun": false,
+       "ver": false,
+       "adaptavel": false,
+       "agil": false,
+       "alongada": false,
+       "arremesso": true,
+       "ataqueDistancia": false,
+       "duasMaos": false,
+       "dupla": false,
+       "leve": true,
+       "municao": false,
+       "versatil": false,
+       "des": false
+      },
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "chatFlavor": "",
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "proposito": "corpo-a-corpo",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "ataques": 0,
+      "proficiencia": "simples",
+      "empunhadura": "leve",
+      "size": "normal",
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "P1tJfU3dCK86I0Sd"
+    },
+    {
+     "name": "Manto do Fascínio",
+     "type": "equipamento",
+     "img": "systems/tormenta20/icons/itens/itens-magicos/manto-do-fascinio.webp",
+     "effects": [
+      {
+       "origin": "Item.VBaB5hQmTMj1YcMD",
+       "tint": "#ffffff",
+       "flags": {
+        "tormenta20": {}
+       },
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "disabled": false,
+       "_id": "f062q2LmOHQbyyej",
+       "transfer": true,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       },
+       "name": "Manto do Fascínio",
+       "img": "systems/tormenta20/icons/itens/itens-magicos/manto-do-fascinio.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.atributos.car.bonus",
+          "value": 1,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      }
+     ],
+     "folder": null,
+     "sort": 200000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "Manto do Fascínio<br><p style=\"text-align:justify\">Este manto de veludo possui bordados de ouro. Você recebe +1 em Carisma (somente após um dia de uso).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 344",
+      "equipado": true,
+      "equipado2": {
+       "slot": 0,
+       "type": "body"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 4500,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "tipo": "acessorio",
+      "armadura": {
+       "value": 0,
+       "penalidade": 0,
+       "maxAtr": 0
+      },
+      "rolls": [],
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "Yzl89YI331eNMsTH"
+    },
+    {
+     "name": "Aura Antinatural",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Animais em um raio de 9m podem perceber a presença antinatural de Hayasha. Eles não se aproximam voluntariamente e ficam apavorados caso sejam forçados, até deixarem a área de efeito.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "0StSfZTPY4uPeURe",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Choro da Banshee",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Hayasha chora e se lamenta, causando desconforto e nervosismo. Criaturas a até 9m capazes de ouvi-la ficam abaladas (Von CD 22 evita e a criatura fica imune a este efeito por 1 dia).</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "standard",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "bdaDtCrgcMHS9NRQ",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Gritos da Banshee",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Uma vez por cena, Hayasha emite gritos terríveis que causam 2d6+8 pontos de dano psíquico em todas criaturas a até 15m que possam ouvi-la.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "standard",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "dr1Cv8mxP1SFIMHR",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "effects": [],
+   "folder": "YHaFUgfdYbWYNCw3",
+   "sort": 100000,
+   "flags": {},
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Hayasha",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "icons/svg/mystery-man.svg",
+     "tint": "#ffffff",
+     "scaleX": 1.2,
+     "scaleY": 1.2,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "cwfOtCFFLfb3ok1j",
+   "name": "Ravarimm",
+   "type": "npc",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 4,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 20,
+     "pv": {
+      "value": 224,
+      "min": -500,
+      "max": 224,
+      "temp": 0
+     },
+     "pm": {
+      "value": 42,
+      "min": 0,
+      "max": 42,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 23,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "8",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Magias Como um mago de 5º nível (CD 20, limite de PM 5). Ele pode lançar magias de armadura sem necessidade de testes de Misticismo.</p>",
+      "public": ""
+     },
+     "raca": "Morto-vivo",
+     "tipo": "mon",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "cura acelerada 5; redução de dano 10/luz",
+     "tesouro": "Padrão.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Martelo de guerra x2 +24 (2d8+24, 19/x3).",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 10,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "value": 13,
+      "atributo": "for",
+      "outros": 0,
+      "treinado": true
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "value": 11,
+      "atributo": "int",
+      "outros": 0,
+      "treinado": true
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "value": 12,
+      "atributo": "con",
+      "outros": 7,
+      "treinado": true
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "value": 9,
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "value": 11,
+      "atributo": "int",
+      "outros": 0,
+      "treinado": true
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "value": 9,
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "value": 9,
+      "atributo": "des",
+      "outros": -1,
+      "treinado": true
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "value": 9,
+      "atributo": "sab",
+      "outros": 8,
+      "treinado": true
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    },
+    "name": "Ravarimm ND 8"
+   },
+   "items": [
+    {
+     "name": "Martelo de guerra",
+     "type": "arma",
+     "img": "systems/tormenta20/icons/itens/equipamentos/martelo-de-guerra.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 200000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Martelo de guerra x2</section><p style=\"text-align:justify\">Outra ferramenta adaptada para combate, esta é a arma favorita de quase todos os anões que não usam machados.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 149",
+      "equipado": 1,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 2.5,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 12,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          null,
+          "",
+          ""
+         ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d8+24",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 19,
+      "criticoX": 3,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "dup": false,
+       "ver": false,
+       "adaptavel": false,
+       "agil": false,
+       "alongada": false,
+       "arremesso": false,
+       "ataqueDistancia": false,
+       "duasMaos": false,
+       "dupla": false,
+       "leve": false,
+       "municao": false,
+       "versatil": false,
+       "des": false
+      },
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "chatFlavor": "",
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "ataques": 0,
+      "proficiencia": "marcial",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "uma",
+      "size": "normal",
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "1FdCj2sVi9vqJ46P"
+    },
+    {
+     "name": "Instrumento de escultor aprimorado",
+     "type": "tesouro",
+     "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
+     "system": {
+      "description": {
+       "value": "Instrumento de escultor aprimorado<br>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 1,
+      "preco": 30,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "container": false,
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "rolls": [],
+      "chatGif": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": 0,
+       "mpMultiplier": false,
+       "target": "",
+       "type": ""
+      },
+      "duracao": {
+       "units": "inst",
+       "value": 0,
+       "special": ""
+      },
+      "range": {
+       "units": "",
+       "value": 0
+      },
+      "alcance": "",
+      "alvo": "",
+      "area": "",
+      "efeito": "",
+      "resistencia": {
+       "txt": "",
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0
+      },
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "folder": null,
+     "sort": 300000,
+     "ownership": {
+      "default": 0
+     },
+     "_id": "5Ziqe4NhMDh3rkOM"
+    },
+    {
+     "name": "Meia armadura",
+     "type": "equipamento",
+     "img": "systems/tormenta20/icons/itens/equipamentos/meia-armadura.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 400000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "meia armadura<br><p style=\"text-align:justify\">Uma cota de malha reforçada com placas de metal.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 154",
+      "equipado": true,
+      "equipado2": {
+       "slot": 0,
+       "type": "body"
+      },
+      "carregado": true,
+      "peso": 22,
+      "espacos": 5,
+      "qtd": 1,
+      "preco": 600,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "tipo": "pesada",
+      "armadura": {
+       "value": 8,
+       "penalidade": -4,
+       "maxAtr": 0
+      },
+      "rolls": [],
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "QYtacwrgKKUbfUGz"
+    },
+    {
+     "_id": "v8vfd1TKdDVc7YFy",
+     "name": "Área Escorregadia",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/area-escorregadia.webp",
+     "effects": [
+      {
+       "_id": "r6WZFVAJnH5MtDfu",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "tint": "#ffffff",
+       "transfer": false,
+       "name": "Área Escorregadia",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "area",
+          "value": "1,5m",
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta a área em +1 quadrado de 1,5m.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "jESwCXnMxQeeare7",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Área Escorregadia",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a CD dos testes de Acrobacia para 15.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "eN04mh9vQvdUT1OQ",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Área Escorregadia",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a CD dos testes de Acrobacia para 20.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 700000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Criaturas na área devem passar em um teste de Reflexos para não cair. Nas rodadas seguintes, criaturas que tentem movimentar-se na área devem fazer testes de Acrobacia para equilíbrio (CD 10).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 180",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "ou",
+      "area": "Quadrado de 3m ou 1 objeto",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": "Reflexos (veja texto)"
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "con",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "GA7lmTknyY29M2nZ",
+     "name": "Imagem Espelhada",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/imagem-espelhada.webp",
+     "effects": [
+      {
+       "_id": "4vw6OCQRZB3vNWEP",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Imagem Espelhada",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.attributes.defesa.bonus",
+          "value": 2,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta o número de cópias em +1 (e o bônus na Defesa em +2).</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "R8JurLK1UBahlPS1",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Imagem Espelhada",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>além do normal, toda vez que uma cópia é destruída, emite um clarão de luz. A criatura que destruiu a cópia fica ofuscada por uma rodada. Requer 2º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "pP66xDC5VH0CGUpV",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Imagem Espelhada",
+       "img": "systems/tormenta20/icons/magias/imagem-espelhada.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.attributes.defesa.bonus",
+          "value": 6,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 800000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Quatro cópias ilusórias de Ravarimm surgem ao seu redor, concedendo +8 na Defesa. Cada vez que um ataque erra Ravarimm, uma das cópias desaparece e o bônus na Defesa diminui em 2.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 195",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "self",
+      "alvo": "Você",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "int",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "ilu",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "Wzg6VbMOtTtCnMGI",
+     "name": "Sussurros Insanos",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/sussurros-insanos.webp",
+     "effects": [
+      {
+       "_id": "TZlracaB4HZlD7gE",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Sussurros Insanos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta o número de alvos em +1.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "16pGXRKuXg8Td40Z",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Sussurros Insanos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 criatura",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 3,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 criatura.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "sCOXzhRoGGw6dQHa",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Sussurros Insanos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "criaturas escolhidas",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 12,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para criaturas escolhidas. Requer 5º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "flags": {
+        "core": {
+         "statusId": "confuso"
+        },
+        "tormenta20": {}
+       },
+       "_id": "Aa7GDvyJGbbAkLyi",
+       "disabled": false,
+       "origin": null,
+       "tint": "#ffffff",
+       "transfer": true,
+       "name": "Confuso",
+       "img": "systems/tormenta20/icons/conditions/confuso.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 900000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Um humanoide em alcance curto fica confuso (Von anula).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 207",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 3,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "1 humanoide",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "int",
+       "bonus": 0,
+       "txt": "Vontade anula"
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 2,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "2xNHkCQdQBZkgkvN",
+     "name": "Toque Vampírico",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/toque-vampirico.webp",
+     "effects": [
+      {
+       "_id": "ba3GhmnYIM5Hc55L",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Toque Vampírico",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a resistência para nenhum. Como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "Yiq6L5ck7bFH1p2u",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Toque Vampírico",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "2d6",
+          "priority": null,
+          "type": "custom",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta o dano em +2d6.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "bFi0A2COTOiEcnof",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Toque Vampírico",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alcance",
+          "value": "pessoal",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "alvo",
+          "value": "você",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "duracao",
+          "value": "Cena",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "dano",
+          "value": "3d6",
+          "priority": null,
+          "type": "custom",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar 3d6 pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "origin": null,
+       "tint": "#ffffff",
+       "flags": {
+        "tormenta20": {}
+       },
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "disabled": false,
+       "_id": "ZIgVJQcQePTePUaT",
+       "transfer": false,
+       "name": "Toque Vampírico (Cena)",
+       "img": "systems/tormenta20/icons/magias/toque-vampirico.webp",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 1000000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Ravarimm faz um ataque</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 209",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 3,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "touch",
+      "alvo": "1 criatura",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "int",
+       "bonus": 0,
+       "txt": "Fortitude reduz à metade"
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "6d6",
+          "trevas",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "tipo": "arc",
+      "circulo": 2,
+      "preparada": false,
+      "escola": "nec",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Drenar Sangue",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Ravarimm drena sangue de uma criatura viva que esteja agarrando; ele causa 4d6 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Ravarimm ou ficará sob o controle dele até que ele a liberte ou seja destruída.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "standard",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "ZvBLZmOK1wmPw40G",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Forma de Morcego",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [
+      {
+       "_id": "BVICexh5hy6sAfRX",
+       "name": "Forma de morcego",
+       "img": "systems/tormenta20/icons/poderes/combate.webp",
+       "type": "base",
+       "transfer": true,
+       "disabled": true,
+       "origin": null,
+       "tint": "#ffffff",
+       "statuses": [],
+       "sort": 0,
+       "flags": {},
+       "description": "",
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "system": {
+        "changes": [
+         {
+          "key": "system.pericias.furt.bonus",
+          "value": 5,
+          "type": "add",
+          "priority": null,
+          "phase": "initial"
+         },
+         {
+          "key": "system.attributes.movement.fly.base",
+          "value": 12,
+          "type": "add",
+          "priority": null,
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": null,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+         "type": null,
+         "itemType": []
+        }
+       },
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Ravarimm vira um morcego. Ele se torna Minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m. Seu equipamento é absorvido (retornando quando volta ao normal) e outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina se fizer um ataque, lançar uma magia ou sofrer dano.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "standard",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "eCaMkSIUCe7ga102",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Sensibilidade ao Sol",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Quando exposto à luz solar direta, Ravarimm fica ofuscado e perde 6d6 PV por rodada.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "sILxxrGNgCvylUFU",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "effects": [],
+   "folder": "YHaFUgfdYbWYNCw3",
+   "sort": 200000,
+   "flags": {},
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Ravarimm",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "icons/svg/mystery-man.svg",
+     "tint": "#ffffff",
+     "scaleX": 1.2,
+     "scaleY": 1.2,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "eoxG2RcLn3vJU4R0",
+   "name": "Verrkash",
+   "type": "npc",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 20,
+     "pv": {
+      "value": 168,
+      "min": -500,
+      "max": 168,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 18,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 0,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 22,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "6",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "",
+      "public": ""
+     },
+     "raca": "Morto-vivo",
+     "tipo": "mon",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "incorpóreo; resistência a magia +2",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Toque drenante +18 (2d6+12 trevas).",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "value": 5,
+      "atributo": "con",
+      "outros": 1,
+      "treinado": true
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "value": 8,
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "value": 8,
+      "atributo": "int",
+      "outros": 0,
+      "treinado": true
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "value": 6,
+      "atributo": "sab",
+      "outros": 2,
+      "treinado": true
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "value": 8,
+      "atributo": "des",
+      "outros": 4,
+      "treinado": true
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "value": 6,
+      "atributo": "sab",
+      "outros": 12,
+      "treinado": true
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    },
+    "name": "Verrkash ND 6"
+   },
+   "items": [
+    {
+     "name": "Toque drenante",
+     "type": "arma",
+     "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 100000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Toque drenante</section>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+      "equipado": 1,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0.5,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 2,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          null,
+          "",
+          ""
+         ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+12",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 19,
+      "criticoX": 2,
+      "alcance": "short",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": true,
+       "dst": false,
+       "dup": false,
+       "mun": false,
+       "ver": false,
+       "adaptavel": false,
+       "agil": false,
+       "alongada": false,
+       "arremesso": true,
+       "ataqueDistancia": false,
+       "duasMaos": false,
+       "dupla": false,
+       "leve": true,
+       "municao": false,
+       "versatil": false,
+       "des": false
+      },
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "chatFlavor": "",
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "proposito": "corpo-a-corpo",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "ataques": 0,
+      "proficiencia": "simples",
+      "empunhadura": "leve",
+      "size": "normal",
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "Eejmy5GktuRY53z7"
+    },
+    {
+     "name": "Drenar Vida",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Uma criatura atingida pelo toque drenante de Verrkash tem seus PV máximos reduzidos em 5 por 1 dia, cumulativamente (Fort CD 24 evita). Caso os PV máximos da criatura sejam reduzidos a 0 desta forma, ela fica inconsciente até que sejam restabelecidos.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "ps8PT3uyqRo1sdkc",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Uivo Fantasma",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Verrkash emite um uivo que causa 2d8+8 pontos de dano psíquico em criaturas a até 18m (Fort CD 24 reduz à metade).</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "move",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "0VkZkJtKhI8MX6QG",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "effects": [],
+   "folder": "YHaFUgfdYbWYNCw3",
+   "sort": 300000,
+   "flags": {},
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Verrkash",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "icons/svg/mystery-man.svg",
+     "tint": "#ffffff",
+     "scaleX": 1.2,
+     "scaleY": 1.2,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "wOJhPBFE4BMTOGH7",
+   "name": "Aparição",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/aparicao.png",
+   "items": [
+    {
+     "type": "poder",
+     "name": "Vulnerabilidade à Luz do Dia",
+     "img": "icons/creatures/unholy/demon-winged-cyclops-drooling.webp",
+     "system": {
+      "description": {
+       "value": "Uma aparição exposta a luz solar natural fica debilitada.",
+       "unidentified": ""
+      },
+      "source": "",
+      "ativacao": {
+       "execucao": "",
+       "custo": 0,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "efeito": "",
+      "alcance": "none",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "ability",
+      "subtipo": "",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": []
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "QbJp5oeSkk7twASs"
+    },
+    {
+     "type": "arma",
+     "name": "Toque drenante",
+     "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Toque drenante</section>\n<p>Uma criatura viva atingida deve fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e a aparição recebe 20 PV temporários cumulativos.</p>",
+       "unidentified": ""
+      },
+      "source": "",
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 0,
+      "espacos": 0,
+      "qtd": 1,
+      "preco": 0,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "3d8+6",
+          "trevas",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "PV Temporário",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+         [
+          "20",
+          "curatpv",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 20,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "des": false,
+       "hib": false
+      },
+      "proficiencia": "simples",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "uma",
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "consume": {
+       "amount": 0,
+       "mpMultiplier": false,
+       "target": "",
+       "type": ""
+      },
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "_id": "hBM4Hmtf6wyipK1B"
+    }
+   ],
+   "effects": [],
+   "folder": "YHaFUgfdYbWYNCw3",
+   "sort": 400000,
+   "flags": {
+    "tormenta20": {
+     "sheet": {},
+     "lvlconfig": {
+      "pv": {},
+      "pm": {}
+     },
+     "version": "1.3.0.0"
+    }
+   },
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 6,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 21,
+     "pv": {
+      "value": 110,
+      "min": -500,
+      "max": 110,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 18,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 17,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "5",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "",
+      "public": ""
+     },
+     "raca": "Morto-vivo",
+     "tipo": "hum",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "incorpóreo",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "Toque drenante +18 (3d8+6 de trevas). Uma criatura viva atingida deve fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e a aparição recebe 20 PV temporários cumulativos.",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 3,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 5,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 14,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 9,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 7,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Aparição",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/aparicao.png",
+     "tint": "#ffffff",
+     "scaleX": 1,
+     "scaleY": 1,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "ijzXxk0dPXydArzX",
+   "name": "Esqueleto",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/ameacas/esqueleto.png",
+   "items": [
+    {
+     "name": "Espada longa",
+     "type": "arma",
+     "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
+     "effects": [],
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<section class=\"secret\">Espada longa</section><p>Arma típica de soldados e guerreiros, esta espada de dois gumes tem lâmina reta medindo entre 80cm e 1m.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 148",
+      "equipado": 0,
+      "equipado2": {
+       "slot": 0,
+       "type": "hand"
+      },
+      "carregado": true,
+      "peso": 2,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 15,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d8+12",
+          "corte",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "criticoM": 19,
+      "criticoX": 2,
+      "alcance": "",
+      "tipoUso": "sim",
+      "propriedades": {
+       "ada": false,
+       "agi": false,
+       "alo": false,
+       "arr": false,
+       "dst": false,
+       "dms": false,
+       "dup": false,
+       "lev": false,
+       "mun": false,
+       "ver": false,
+       "adaptavel": false,
+       "agil": false,
+       "alongada": false,
+       "arremesso": false,
+       "ataqueDistancia": false,
+       "duasMaos": false,
+       "dupla": false,
+       "leve": false,
+       "municao": false,
+       "versatil": false,
+       "des": false,
+       "hib": false
+      },
+      "ativacao": {
+       "custo": null,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "chatFlavor": "",
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "proficiencia": "marcial",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "uma",
+      "size": "normal",
+      "ataques": 0,
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "folder": null,
+     "sort": 2200000,
+     "_id": "mZzzslTz2Medf6ta"
+    },
+    {
+     "_id": "zBvxEggAh7vpH9YY",
+     "name": "Escudo pesado",
+     "type": "equipamento",
+     "img": "systems/tormenta20/icons/itens/equipamentos/escudo-pesado.webp",
+     "effects": [],
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Normalmente feito de aço, este escudo é preso ao antebraço  e também  deve  ser  empunhado com firmeza, impedindo o usuário de usar aquela mão.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 154",
+      "equipado": true,
+      "carregado": true,
+      "peso": 7,
+      "espacos": 2,
+      "qtd": 1,
+      "preco": 15,
+      "pv": {
+       "value": 0,
+       "max": 0
+      },
+      "rd": 0,
+      "tipo": "escudo",
+      "armadura": {
+       "value": 2,
+       "penalidade": -2,
+       "maxAtr": 0
+      },
+      "rolls": [],
+      "origin": "",
+      "tags": [],
+      "chatFlavor": "",
+      "chatGif": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "upgrades": {
+       "melhoria1": "",
+       "melhoria2": "",
+       "melhoria3": "",
+       "melhoria4": "",
+       "material": "",
+       "encanto1": "",
+       "encanto2": "",
+       "encanto3": ""
+      },
+      "rolltags": [],
+      "automationtags": [],
+      "enableAutoUpgrades": true,
+      "equipado2": {
+       "slot": 0,
+       "type": "body"
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     },
+     "folder": null,
+     "sort": 101563
+    }
+   ],
+   "effects": [],
+   "folder": "YHaFUgfdYbWYNCw3",
+   "sort": 500000,
+   "flags": {
+    "tormenta20": {
+     "sheet": {},
+     "lvlconfig": {
+      "pv": {},
+      "pm": {}
+     },
+     "version": "1.3.0.0"
+    }
+   },
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": -5,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 10,
+     "pv": {
+      "value": 14,
+      "min": -500,
+      "max": 14,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 14,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "2",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "",
+      "public": ""
+     },
+     "raca": "Morto-vivo",
+     "tipo": "hum",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "redução de corte, frio e perfuração 5",
+     "tesouro": "Nenhum.",
+     "role": "lackey",
+     "origem": "",
+     "ataquescac": "Espada longa +14 (2d8+12, 19).",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 5,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 5,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 5,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "atributo": "con",
+      "outros": 2,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "atributo": "des",
+      "outros": 1,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 6,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "atributo": "des",
+      "outros": 3,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "atributo": "sab",
+      "outros": 11,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    }
+   },
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Esqueleto",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "systems/tormenta20/icons/ameacas/esqueleto.png",
+     "tint": "#ffffff",
+     "scaleX": 1,
+     "scaleY": 1,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 1
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "folder": "xg53otwrppI8O6y1",
+   "name": "Masmorra - Desafio de Tenebra",
+   "navigation": false,
+   "thumb": null,
+   "width": 2495,
+   "height": 3327,
+   "padding": 0,
+   "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+   },
+   "grid": {
+    "type": 1,
+    "size": 64,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 1.5,
+    "units": "m"
+   },
+   "tokenVision": false,
+   "fog": {
+    "colors": {
+     "explored": null,
+     "unexplored": null
+    },
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+     "enabled": true,
+     "alpha": 0.5,
+     "bright": false,
+     "color": null,
+     "coloration": 1,
+     "luminosity": 0,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     }
+    },
+    "cycle": true,
+    "base": {
+     "hue": 0,
+     "intensity": 0,
+     "luminosity": 0,
+     "saturation": 0,
+     "shadows": 0
+    },
+    "dark": {
+     "hue": 0.7138888888888889,
+     "intensity": 0,
+     "luminosity": -0.25,
+     "saturation": 0,
+     "shadows": 0
+    }
+   },
+   "drawings": [],
+   "tokens": [],
+   "lights": [],
+   "notes": [],
+   "sounds": [],
+   "regions": [],
+   "tiles": [],
+   "walls": [],
+   "playlist": null,
+   "playlistSound": null,
+   "journal": null,
+   "journalEntryPage": null,
+   "weather": "",
+   "flags": {},
+   "navName": "",
+   "ownership": {
+    "default": 0
+   },
+   "shiftX": 0,
+   "shiftY": 0,
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "Masmorra - Desafio de Tenebra",
+     "background": {
+      "color": "#3d3846",
+      "src": "modules/libertacao-de-valkaria-t20/assets/desafio-07/mapas/masmorra.webp",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "elevation": {
+      "bottom": 0,
+      "top": null
+     },
+     "foreground": {
+      "src": null,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "fog": {
+      "src": null
+     },
+     "textures": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "fill",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0
+     },
+     "visibility": {
+      "levels": []
+     },
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "initialLevel": "defaultLevel0000",
+   "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+   },
+   "templates": [],
+   "_id": "H1kLmugYuws52uUi",
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  }
+ ],
+ "journal": [
+  {
+   "_id": "8jOquihvQNT6atF6",
+   "name": "Mapa numerado 1 (Mestre)",
+   "folder": "uv196PAW82qNFld9",
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   },
+   "pages": [
+    {
+     "_id": "4OY5l3TE2SSpeLEB",
+     "name": "Mapa numerado 1 (Mestre)",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "image": {
+      "caption": ""
+     },
+     "text": {
+      "format": 1
+     },
+     "video": {
+      "controls": true,
+      "volume": 0.5
+     },
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-07/handouts/mapa-numerado-1.webp",
+     "system": {},
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     },
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ]
+  },
+  {
+   "_id": "ccbhFuhkcLqCkYjq",
+   "name": "Mapa numerado 2 (Mestre)",
+   "folder": "uv196PAW82qNFld9",
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   },
+   "pages": [
+    {
+     "_id": "VxXKQMFvsoHSzzV5",
+     "name": "Mapa numerado 2 (Mestre)",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "image": {
+      "caption": ""
+     },
+     "text": {
+      "format": 1
+     },
+     "video": {
+      "controls": true,
+      "volume": 0.5
+     },
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-07/handouts/mapa-numerado-2.webp",
+     "system": {},
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     },
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ]
+  },
+  {
+   "_id": "V2TyKIZvlij9HSkF",
+   "name": "Mapa numerado 3 (Mestre)",
+   "folder": "uv196PAW82qNFld9",
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   },
+   "pages": [
+    {
+     "_id": "MjkqtrECj21FQBRG",
+     "name": "Mapa numerado 3 (Mestre)",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "image": {
+      "caption": ""
+     },
+     "text": {
+      "format": 1
+     },
+     "video": {
+      "controls": true,
+      "volume": 0.5
+     },
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-07/handouts/mapa-numerado-3.webp",
+     "system": {},
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     },
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ]
+  }
+ ],
+ "items": [],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "combats": [],
+ "folders": [
+  {
+   "_id": "yr4QGFPrzhppkt4p",
+   "name": "A Libertação de Valkaria",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "YHaFUgfdYbWYNCw3",
+   "name": "07 - Desafio de Tenebra",
+   "type": "Actor",
+   "folder": "yr4QGFPrzhppkt4p",
+   "sorting": "m",
+   "sort": 700000,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "NKcmPx02y3AmoLek",
+   "name": "A Libertação de Valkaria",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "xg53otwrppI8O6y1",
+   "name": "07 - Desafio de Tenebra",
+   "type": "Scene",
+   "folder": "NKcmPx02y3AmoLek",
+   "sorting": "m",
+   "sort": 700000,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "XPqHOgOjlBfkSOZh",
+   "name": "A Libertação de Valkaria",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "uv196PAW82qNFld9",
+   "name": "07 - Desafio de Tenebra",
+   "type": "JournalEntry",
+   "folder": "XPqHOgOjlBfkSOZh",
+   "sorting": "m",
+   "sort": 700000,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  }
+ ],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7"
+ }
+}

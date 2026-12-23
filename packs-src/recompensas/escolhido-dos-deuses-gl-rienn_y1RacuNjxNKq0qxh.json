@@ -4,7 +4,100 @@
   "type": "poder",
   "img": "systems/tormenta20/icons/poderes/origem.webp",
   "folder": "dFsmvvc85Jsj2Ri4",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "L8SI8OuogT8T2gWz",
+      "name": "Contra não elfos: perícias de Carisma +2",
+      "img": "systems/tormenta20/icons/poderes/origem.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": true,
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.ades.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atua.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.enga.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.inti.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.joga.bonus",
+            "value": 2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_key": "!items.effects!y1RacuNjxNKq0qxh.L8SI8OuogT8T2gWz"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p>Você possui uma perfeição que quase se iguala à dos elfos. Você recebe +2 em testes de perícias baseadas em Carisma contra não elfos e, uma vez por cena, se passar em um teste de perícia baseada em Carisma, recebe 2 PM temporários.</p>",

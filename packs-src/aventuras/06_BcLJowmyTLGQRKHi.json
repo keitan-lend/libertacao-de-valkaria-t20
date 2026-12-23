@@ -1,0 +1,5475 @@
+{
+ "_id": "BcLJowmyTLGQRKHi",
+ "_key": "!adventures!BcLJowmyTLGQRKHi",
+ "name": "06 - Desafio de Marah",
+ "img": "modules/libertacao-de-valkaria-t20/assets/capa.webp",
+ "caption": "A Libertação de Valkaria - Desafio de Marah",
+ "description": "<p>Desafio de Marah.</p>",
+ "folder": null,
+ "sort": 600000,
+ "actors": [
+  {
+   "_id": "16IAQkoblupmRCw0",
+   "name": "Nandira, Nandara e Nandora",
+   "type": "npc",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": -1,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 6,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 20,
+     "pv": {
+      "value": 98,
+      "min": -500,
+      "max": 98,
+      "temp": 0
+     },
+     "pm": {
+      "value": 24,
+      "min": 0,
+      "max": 24,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 18,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "4",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Magias Como uma feiticeira de 4º nível (CD 20, limite de PM 7).</p>",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "esp",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "imunidade a efeitos mentais; redução de dano 5/adamante",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "",
+     "movimento": "sem redução por terreno difícil natural",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 5,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "value": 10,
+      "atributo": "car",
+      "outros": 2,
+      "treinado": true
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "value": 10,
+      "atributo": "car",
+      "outros": 2,
+      "treinado": true
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "value": 4,
+      "atributo": "con",
+      "outros": 0,
+      "treinado": true
+     },
+     "furt": {
+      "value": 7,
+      "atributo": "des",
+      "outros": 2,
+      "treinado": true
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "value": 7,
+      "atributo": "des",
+      "outros": 0,
+      "treinado": true
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "value": 9,
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": true
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "value": 5,
+      "atributo": "int",
+      "outros": 1,
+      "treinado": true
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "value": 9,
+      "atributo": "sab",
+      "outros": 3,
+      "treinado": true
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "value": 7,
+      "atributo": "des",
+      "outros": 4,
+      "treinado": true
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "value": 9,
+      "atributo": "sab",
+      "outros": 6,
+      "treinado": true
+     },
+     "vont": {
+      "value": 9,
+      "atributo": "sab",
+      "outros": 6,
+      "treinado": true
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    },
+    "name": "Nandira, Nandara e Nandora ND 4"
+   },
+   "items": [
+    {
+     "_id": "mNDHL1XIijuuHKT9",
+     "name": "Comando",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/comando.webp",
+     "effects": [
+      {
+       "_id": "9TKCtxLvHW8073vH",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Comando",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 criatura",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 criatura.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "54S4gzkb0FahGxFl",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Comando",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta a quantidade de alvos em +1.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "gtfnu2hmgUJpu2xZ",
+       "disabled": false,
+       "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Alvo Afetado",
+       "img": "systems/tormenta20/icons/magias/comando.webp",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 300000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>No início do seu próximo turno, 2 criaturas em alcance curto ficam pasmas por 1 rodada (Von evita; só pode ficar pasmo por esta magia uma vez por cena).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 184",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 1,
+       "units": "round",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "1 humanóide",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "sab",
+       "bonus": 0,
+       "txt": "Vontade anula"
+      },
+      "rolls": [],
+      "tipo": "div",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "GbiDNY5pShvsE04P",
+     "name": "Controlar Plantas",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/controlar-plantas.webp",
+     "effects": [
+      {
+       "_id": "Ukeok8BqUdjdLOR7",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Controlar Plantas",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "area",
+          "value": "alvo de 1 planta",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "resistencia",
+          "value": "nenhuma",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": null,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a área para alvo de 1 planta e a resistência para nenhuma. Em vez do normal, você pode fazer a planta se mover como se fosse animada. Ela não pode causar dano ou atrapalhar a concentração de um conjurador.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "x2S7ZIgabVw2K4SU",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Controlar Plantas",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "duracao",
+          "value": "instantânea",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a duração para instantânea. Em vez do normal, as plantas na área diminuem, como se tivessem sido podadas. Terreno difícil muda para terreno normal e não fornece camuflagem. Esse efeito dissipa o uso normal de Controlar Plantas.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "b997UHRAaCf97OaZ",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Controlar Plantas",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>além do normal, criaturas que falhem na resistência também ficam imóveis.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "13Lp7b1WYSKO9Jsi",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Controlar Plantas",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alcance",
+          "value": "pessoal",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "area",
+          "value": "alvo (você)",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "resistencia",
+          "value": "nenhuma",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alcance para pessoal, a área para alvo (você) e a resistência para nenhuma. Em vez do normal, você consegue se comunicar com plantas, que começam com atitude prestativa em relação a você. Além disso, você pode fazer testes de Diplomacia com plantas. Em geral, plantas têm uma percepção limitada de seus arredores e normalmente fornecem respostas simplórias.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "BYXJnNUeysHNQEe5",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Falar com Plantas (Aprimoramento de +2 PM)",
+       "img": "systems/tormenta20/icons/magias/controlar-plantas.webp",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 400000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 188",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "",
+      "area": "quadrado com 9m de lado",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "sab",
+       "bonus": 0,
+       "txt": "Reflexos anula"
+      },
+      "rolls": [],
+      "tipo": "div",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "tra",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "WPXcDI9D2iRVkb2O",
+     "name": "Enfeitiçar",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
+     "effects": [
+      {
+       "_id": "k1zMUJWa2IHT4kqy",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Enfeitiçar",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>em vez do normal, você sugere uma ação para o alvo e ele obedece. A sugestão deve ser feita de modo que pareça aceitável, a critério do mestre. Pedir ao alvo que pule de um precipício, por exemplo, dissipa a magia. Já sugerir a um guarda que descanse um pouco, de modo que você e seus aliados passem por ele, é aceitável. Quando o alvo executa a ação, a magia termina. Você pode determinar uma condição específica para a sugestão: por exemplo, que um rico mercador doe suas moedas para o primeiro mendigo que encontrar.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "tMFlyYdng1GGERaU",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Enfeitiçar",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 espírito ou monstro",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 espírito ou monstro. Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "eEf1fxfu4zIaGazG",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Enfeitiçar",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>afeta todos os alvos dentro do alcance.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "w3CHG08oS6XRWCsT",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Bônus em Diplomacia",
+       "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.pericias.dipl.bonus",
+          "value": 10,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "iABO5UxzXVjknt0l",
+       "disabled": false,
+       "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Alvo Hostil",
+       "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.pericias.vont.bonus",
+          "value": 5,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 500000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Um humanoide em alcance curto fica enfeitiçado (Von anula). Ações hostis contra o alvo ou seus aliados dissipa a magia.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 191",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "1 humanóide",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "int",
+       "bonus": 0,
+       "txt": "Vontade anula"
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "tags": [
+       "Encantamento"
+      ],
+      "origin": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "5Sqq16RO4HCHHke3",
+     "name": "Marca da Obediência",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/marca-da-obediencia.webp",
+     "effects": [
+      {
+       "_id": "ip3NuYljnr7l9O16",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Marca da Obediência",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "duracao",
+          "value": "1 dia",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 3,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a duração para um dia. Se não estiver em combate, a criatura só pode fazer o teste de Vontade a cada hora. Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "DCvvmAxCarq1Fwyr",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Marca da Obediência",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 3,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>sempre que o alvo fizer o teste de Vontade e falhar, a marca causa 3d6 pontos de dano psíquico. Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "d3v58Gt8KaFlbZad",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Marca da Obediência",
+       "img": "systems/tormenta20/icons/magias/marca-da-obediencia.webp",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 600000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>A dríade ordena que uma criatura adjacente não deixe a câmara até o fim do dia (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes (ou a cada hora, se não estiver em combate).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 198",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 3,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "touch",
+      "alvo": "1 criatura",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "sab",
+       "bonus": 0,
+       "txt": "Vontade anula"
+      },
+      "rolls": [],
+      "tipo": "uni",
+      "circulo": 2,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "EdhJEZXQffVpm98v",
+     "name": "Tranquilidade",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/tranquilidade.webp",
+     "effects": [
+      {
+       "_id": "RgJ0zpFNjPa7hkfn",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Tranquilidade",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 criatura",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 criatura.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "2nvCGLnTUZ8t5qup",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Tranquilidade",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta o número de alvos em +1.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "kjMZJafLH9UKe4fY",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Tranquilidade",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alcance",
+          "value": "médio",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "alvo",
+          "value": "criaturas escolhidas",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alcance para médio e o alvo para criaturas escolhidas. Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "1X9JkaEddopDPNuL",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Alvo Afetado",
+       "img": "systems/tormenta20/icons/magias/tranquilidade.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.modificadores.ataque.geral",
+          "value": -2,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 700000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de -2 em testes de ataque). Ações hostis contra o alvo ou seus aliados dissipam a magia.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 210",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "1 animal ou humanóide",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "sab",
+       "bonus": 0,
+       "txt": "Vontade parcial"
+      },
+      "rolls": [],
+      "tipo": "div",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Aprofundar Relação",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Uma criatura enfeitiçada em alcance curto tem seus PM máximos reduzidos em 1 até sair da masmorra (Ref CD 20 reduz para perda de 1 PM). Caso os PM da criatura sejam reduzidos a 0 por esta habilidade, ela fica fascinada pela dríade e decide ficar perto dela por 1 dia.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "standard",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "1Nan4qCUdmrrS0Gk",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Caminhar em Árvores",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>A dríade entra em uma árvore adjacente que seja maior do que ela, e pode permanecer dentro da árvore livremente, percebendo os arredores de forma normal (mas sem poder executar outras ações). Também pode sair na mesma árvore ou em qualquer outra árvore em um raio de 1km como ação livre. Se estiver dentro de uma árvore que seja destruída, a dríade reaparece e perde 10d6 pontos de vida.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "full",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "oQyUpBhy8FkfVNXa",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Simbiose",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>A verdadeira forma de cada irmã é uma enorme árvore. Quando sua forma humanoide é destruída, outra irá surgir em poucos dias nesta árvore. A forma humanoide não pode se afastar mais de 1km da floresta onde repousa sua árvore, ou perde 8d6 pontos de vida por hora. Essa perda de vida só pode ser curada após retornar para sua árvore. A única forma de matar uma dríade é destruir a árvore.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "H7bYZXs7ZGz0YXCL",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "effects": [],
+   "folder": "pTzwWT8NjRzrSvSO",
+   "sort": 100000,
+   "flags": {},
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Nandira, Nandara e Nandora",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "icons/svg/mystery-man.svg",
+     "tint": "#ffffff",
+     "scaleX": 1.2,
+     "scaleY": 1.2,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "yvWHPAyReF5pe7v2",
+   "name": "Sílfide Bardo",
+   "type": "npc",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": -2,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 4,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 20,
+     "pv": {
+      "value": 80,
+      "min": -500,
+      "max": 80,
+      "temp": 0
+     },
+     "pm": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 12,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 17,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "penumbra"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "4",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "<p>Magias Como um bardo de 4º nível (CD 20, limite de PM 8).</p>",
+      "public": ""
+     },
+     "raca": "Sílfide",
+     "tipo": "esp",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "evasão",
+     "tesouro": "Padrão.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "min",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "dipl": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "enga": {
+      "value": 8,
+      "atributo": "car",
+      "outros": 2,
+      "treinado": true
+     },
+     "fort": {
+      "value": 5,
+      "atributo": "con",
+      "outros": 3,
+      "treinado": true
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "value": 7,
+      "atributo": "des",
+      "outros": 1,
+      "treinado": true
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "value": 6,
+      "atributo": "int",
+      "outros": 2,
+      "treinado": true
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "value": 5,
+      "atributo": "sab",
+      "outros": 8,
+      "treinado": true
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "value": 7,
+      "atributo": "des",
+      "outros": 3,
+      "treinado": true
+     },
+     "reli": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "value": 5,
+      "atributo": "sab",
+      "outros": 11,
+      "treinado": true
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    },
+    "name": "Sílfide Bardo ND 4"
+   },
+   "items": [
+    {
+     "_id": "0tt1ZDcCIuWlkGqG",
+     "name": "Área Escorregadia",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/area-escorregadia.webp",
+     "effects": [
+      {
+       "_id": "pffXIj4wRS5DyvK0",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "tint": "#ffffff",
+       "transfer": false,
+       "name": "Área Escorregadia",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "area",
+          "value": "1,5m",
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta a área em +1 quadrado de 1,5m.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "XFQ0gNOEwxDllW5O",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Área Escorregadia",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a CD dos testes de Acrobacia para 15.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "V3yeUWDaIHgoroKl",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Área Escorregadia",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a CD dos testes de Acrobacia para 20.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 300000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Um item em alcance curto fica escorregadio até o fim da cena. Uma criatura segurando o item deve passar em um teste de Reflexos) para não deixar o item cair cada vez que usá-lo.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 180",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "ou",
+      "area": "Quadrado de 3m ou 1 objeto",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "",
+       "bonus": 0,
+       "txt": "Reflexos (veja texto)"
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "con",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "239P6c4lZQcXuaNs",
+     "name": "Criar Ilusão",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/criar-ilusao.webp",
+     "effects": [
+      {
+       "_id": "Zo8E24Tkf6oEnIdn",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "duracao",
+          "value": "sustentada",
+          "priority": 0,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a duração para sustentada. A cada rodada você pode gastar uma ação livre para mover a imagem ou alterar levemente o som, como aumentar o volume ou fazer com que pareça se afastar ou se aproximar, ainda dentro dos limites do efeito. Você pode, por exemplo, criar a ilusão de um fantasma que anda pela sala, controlando seus movimentos. Quando você para de sustentar a magia, a imagem ou som persistem por mais uma rodada antes de a magia se dissipar.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "C7ZoKRyHUvl2bbUu",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta o efeito da ilusão em +1 cubo de 1,5m.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "qBZUh5gHc1iY8Ubp",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>também pode criar ilusões de imagem e sons combinados.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "V00UiUbCY6zo4Mpj",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>também pode criar sons complexos com volume máximo equivalente ao que cinco pessoas podem produzir para cada cubo de 1,5m no efeito. Com uma ação livre, você pode alterar o volume do som ou fazê-lo se aproximar ou se afastar dentro do alcance.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "mXgOXNk0or2kIRXA",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>também pode criar odores e sensações térmicas, que são percebidos a uma distância igual ao dobro do tamanho máximo do efeito. Por exemplo, uma miragem de uma fogueira com 4 cubos de 1,5m poderia emanar calor e cheiro de queimado a até 12m.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "KPFgMVHxtPEy3mXC",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alcance",
+          "value": "longo",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alcance para longo e o efeito para esfera com 30m de raio. Em vez do normal, você cria um som muito alto, equivalente a uma multidão. Criaturas na área lançam magias como se estivessem em uma condição ruim e a CD de testes de Percepção para ouvir aumenta em +10. Requer 2º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "N6HQvSg7Agw9O2n2",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>também criar sensações táteis, como texturas; criaturas que não saibam que é uma ilusão não conseguem atravessá-la sem passar em um teste de Vontade (objetos ainda a atravessam). A ilusão ainda é incapaz de causar ou sofrer dano. Requer 2º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "m8K2zpd1hIJzfTQK",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Criar Ilusão",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "duracao",
+          "value": "sustentada",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda a duração para sustentada. Além do normal, você pode gastar uma ação livre para modificar livremente a ilusão (mas não pode acrescentar novos aprimoramentos após lançá-la). Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 400000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>O sílfide pode criar ilusões com imagens e sons combinados em alcance médio. A ilusões podem ocupar até 6 cubos de 1,5m e também criar sensações táteis, como texturas. Criaturas que não saibam ser ilusões não conseguem atravessá-las. As ilusões são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 189",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "ilusão que se estende a até 4 cubos de 1,5m",
+      "alcance": "medium",
+      "alvo": "",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "int",
+       "bonus": 0,
+       "txt": "Vontade desacredita"
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "ilu",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "_id": "IiQmoJa526ka2NFC",
+     "name": "Enfeitiçar",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
+     "effects": [
+      {
+       "_id": "f76NcuD7DtH8r7mi",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Enfeitiçar",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>em vez do normal, você sugere uma ação para o alvo e ele obedece. A sugestão deve ser feita de modo que pareça aceitável, a critério do mestre. Pedir ao alvo que pule de um precipício, por exemplo, dissipa a magia. Já sugerir a um guarda que descanse um pouco, de modo que você e seus aliados passem por ele, é aceitável. Quando o alvo executa a ação, a magia termina. Você pode determinar uma condição específica para a sugestão: por exemplo, que um rico mercador doe suas moedas para o primeiro mendigo que encontrar.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "fWqhzCdQmscmyRuF",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Enfeitiçar",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 espírito ou monstro",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 espírito ou monstro. Requer 3º círculo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "PZPuUdAuF0qoNMt1",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "tint": "#ffffff",
+       "name": "Enfeitiçar",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>afeta todos os alvos dentro do alcance.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "RKD3TbHg7w4BERTI",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Bônus em Diplomacia",
+       "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.pericias.dipl.bonus",
+          "value": 10,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      },
+      {
+       "_id": "u5yOIclrK38EY0k3",
+       "disabled": false,
+       "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+       },
+       "origin": null,
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "name": "Alvo Hostil",
+       "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.pericias.vont.bonus",
+          "value": 5,
+          "priority": null,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null,
+       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+       }
+      }
+     ],
+     "folder": null,
+     "sort": 500000,
+     "flags": {},
+     "system": {
+      "description": {
+       "value": "<p>Cada humanoide em alcance curto fica enfeitiçado até o fim da cena, ou até o sílfide ou um de seus aliados tomar uma ação hostil contra a criatura.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 191",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "1 humanóide",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "int",
+       "bonus": 0,
+       "txt": "Vontade anula"
+      },
+      "rolls": [],
+      "tipo": "arc",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "tags": [
+       "Encantamento"
+      ],
+      "origin": "",
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "ownership": {
+      "default": 0
+     },
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Espírito da Natureza",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>O sílfide bardo pode falar com animais livremente.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "xS91YKWvJcpPJraO",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Magia Discreta",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Quando lança uma magia, o sílfide não precisa gesticular ou falar, e pode lançar a magia com as mãos presas etc. Perceber que ele lançou uma magia exige passar em um teste de Misticismo (CD 20).</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 2,
+       "condicao": "",
+       "execucao": "free",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "Uvw3MFuEEj7ZTvDO",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "effects": [],
+   "folder": "pTzwWT8NjRzrSvSO",
+   "sort": 200000,
+   "flags": {},
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Sílfide Bardo",
+    "displayName": 0,
+    "width": 0.5,
+    "height": 0.5,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "icons/svg/mystery-man.svg",
+     "tint": "#ffffff",
+     "scaleX": 1.2,
+     "scaleY": 1.2,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "5t9epCFL7HLyigCL",
+   "name": "Prislanya",
+   "type": "npc",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "atributos": {
+     "for": {
+      "value": 0,
+      "bonus": 0,
+      "base": 0,
+      "racial": 0
+     },
+     "des": {
+      "value": 0,
+      "bonus": 0,
+      "base": 1,
+      "racial": 0
+     },
+     "con": {
+      "value": 0,
+      "bonus": 0,
+      "base": 4,
+      "racial": 0
+     },
+     "int": {
+      "value": 0,
+      "bonus": 0,
+      "base": 2,
+      "racial": 0
+     },
+     "sab": {
+      "value": 0,
+      "bonus": 0,
+      "base": 3,
+      "racial": 0
+     },
+     "car": {
+      "value": 0,
+      "bonus": 0,
+      "base": 5,
+      "racial": 0
+     }
+    },
+    "attributes": {
+     "cd": 20,
+     "pv": {
+      "value": 144,
+      "min": -500,
+      "max": 144,
+      "temp": 0
+     },
+     "pm": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "temp": 0
+     },
+     "movement": {
+      "burrow": {
+       "base": 0,
+       "bonus": []
+      },
+      "climb": {
+       "base": 0,
+       "bonus": []
+      },
+      "fly": {
+       "base": 0,
+       "bonus": []
+      },
+      "swim": {
+       "base": 0,
+       "bonus": []
+      },
+      "walk": {
+       "base": 9,
+       "bonus": []
+      },
+      "unit": "m",
+      "hover": false,
+      "tags": []
+     },
+     "defesa": {
+      "base": 19,
+      "value": 0,
+      "outros": 0,
+      "atributo": "des",
+      "pda": 0,
+      "bonus": [],
+      "condi": 0
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ],
+      "custom": ""
+     },
+     "conjuracao": "int",
+     "nivel": {
+      "value": 1,
+      "xp": {
+       "value": 0,
+       "pct": 0,
+       "proximo": 0
+      }
+     },
+     "nd": "6",
+     "carga": {
+      "value": 0,
+      "base": 10,
+      "bonus": [],
+      "max": 0,
+      "pct": 0,
+      "encumbered": false,
+      "atributo": "for",
+      "limit": 0
+     },
+     "treino": 0
+    },
+    "detalhes": {
+     "biography": {
+      "value": "",
+      "public": ""
+     },
+     "raca": "",
+     "tipo": "esp",
+     "divindade": "",
+     "equipamento": "",
+     "resistencias": "imunidade a atordoamento e efeitos mentais; resistência a magia +5",
+     "tesouro": "Nenhum.",
+     "role": "solo",
+     "origem": "",
+     "ataquescac": "",
+     "movimento": "",
+     "ataquesad": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "perda": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "acido": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "corte": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "eletricidade": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "essencia": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "fogo": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "frio": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "impacto": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "luz": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "psiquico": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "perfuracao": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "trevas": {
+       "value": 0,
+       "base": 0,
+       "bonus": [],
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "excecao": 0,
+       "danoPorDado": false
+      },
+      "dano": {
+       "value": 0,
+       "imunidade": false,
+       "vulnerabilidade": false,
+       "base": 0,
+       "bonus": [],
+       "excecao": 0,
+       "danoPorDado": false
+      }
+     },
+     "ic": {
+      "value": [
+       "atordoamento"
+      ],
+      "custom": ""
+     },
+     "idiomas": {
+      "value": [
+       "comum"
+      ]
+     },
+     "profArmaduras": {
+      "value": []
+     },
+     "profArmas": {
+      "value": []
+     }
+    },
+    "dinheiro": {
+     "tl": 0,
+     "to": 0,
+     "tp": 0,
+     "tc": 0
+    },
+    "resources": {
+     "primary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 1"
+     },
+     "secondary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 2"
+     },
+     "tertiary": {
+      "value": 0,
+      "max": 0,
+      "label": "Recurso 3"
+     },
+     "deathsave": {
+      "value": 0,
+      "max": 3,
+      "label": "Falha na Morte"
+     },
+     "shadow": {
+      "value": 0,
+      "max": 5,
+      "label": "Pontos de Sombra"
+     },
+     "catarse": {
+      "value": 0,
+      "max": 3,
+      "label": "Catarse"
+     }
+    },
+    "pericias": {
+     "acro": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ades": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atle": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "atua": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cava": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "conh": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "cura": {
+      "value": 8,
+      "atributo": "sab",
+      "outros": 2,
+      "treinado": true
+     },
+     "dipl": {
+      "value": 10,
+      "atributo": "car",
+      "outros": 2,
+      "treinado": true
+     },
+     "enga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "fort": {
+      "value": 7,
+      "atributo": "con",
+      "outros": -1,
+      "treinado": false
+     },
+     "furt": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "guer": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "inic": {
+      "value": 4,
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false
+     },
+     "inti": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "intu": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "label": "",
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false
+     },
+     "inve": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "joga": {
+      "atributo": "car",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ladi": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "luta": {
+      "atributo": "for",
+      "outros": 7,
+      "treinado": true,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "mist": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "nobr": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "ofi0": {
+      "atributo": "int",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "perc": {
+      "value": 6,
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false
+     },
+     "pilo": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "pont": {
+      "atributo": "des",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "refl": {
+      "value": 6,
+      "atributo": "des",
+      "outros": 6,
+      "treinado": true
+     },
+     "reli": {
+      "value": 8,
+      "atributo": "sab",
+      "outros": 2,
+      "treinado": true
+     },
+     "sobr": {
+      "atributo": "sab",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     },
+     "vont": {
+      "value": 8,
+      "atributo": "sab",
+      "outros": 10,
+      "treinado": true
+     },
+     "_pc0": {
+      "atributo": "for",
+      "outros": 0,
+      "treinado": false,
+      "st": false,
+      "pda": false,
+      "size": false,
+      "custom": false,
+      "label": ""
+     }
+    },
+    "modificadores": {
+     "atributos": {
+      "geral": [
+       ""
+      ],
+      "fisicos": [
+       ""
+      ],
+      "mentais": [
+       ""
+      ],
+      "for": [
+       ""
+      ],
+      "des": [
+       ""
+      ],
+      "con": [
+       ""
+      ],
+      "int": [
+       ""
+      ],
+      "sab": [
+       ""
+      ],
+      "car": [
+       ""
+      ]
+     },
+     "dano": {
+      "geral": [
+       ""
+      ],
+      "cac": [
+       ""
+      ],
+      "ad": [
+       ""
+      ],
+      "mag": [
+       ""
+      ],
+      "alq": [
+       ""
+      ]
+     },
+     "custoPM": 0,
+     "pericias": {
+      "geral": [
+       ""
+      ],
+      "semataque": [
+       ""
+      ],
+      "ataque": [
+       ""
+      ],
+      "resistencia": [
+       ""
+      ],
+      "atr": {
+       "for": [
+        ""
+       ],
+       "des": [
+        ""
+       ],
+       "con": [
+        ""
+       ],
+       "int": [
+        ""
+       ],
+       "sab": [
+        ""
+       ],
+       "car": [
+        ""
+       ]
+      }
+     },
+     "ataque": {
+      "geral": [],
+      "cac": [],
+      "ad": []
+     },
+     "cura": {
+      "geral": [],
+      "mag": [],
+      "alq": []
+     }
+    },
+    "name": "Prislanya ND 6"
+   },
+   "items": [
+    {
+     "name": "Aparência Divina",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Qualquer criatura inteligente (Int –3 ou maior) que ataca Prislanya deve fazer um teste de Vontade (CD 22). Se falhar, perde sua ação.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "kjYSEED9T8ubALnR",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    },
+    {
+     "name": "Conceder Desejo",
+     "type": "poder",
+     "img": "systems/tormenta20/icons/poderes/combate.webp",
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {},
+     "ownership": {
+      "default": 0
+     },
+     "system": {
+      "description": {
+       "value": "<p>Prislanya pode lançar a magia Desejo para cada aventureiro que desiste de salvar Valkaria, sem gastar PM.</p>",
+       "unidentified": ""
+      },
+      "tipo": "ability",
+      "subtipo": "",
+      "ativacao": {
+       "custo": 0,
+       "condicao": "",
+       "execucao": "standard",
+       "qtd": "",
+       "special": ""
+      },
+      "rolls": []
+     },
+     "_id": "ACaTZdI0owup286O",
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "effects": [],
+   "folder": "pTzwWT8NjRzrSvSO",
+   "sort": 300000,
+   "flags": {},
+   "ownership": {
+    "default": 0
+   },
+   "prototypeToken": {
+    "flags": {},
+    "name": "Prislanya",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+     "attribute": "attributes.pv"
+    },
+    "bar2": {
+     "attribute": "attributes.pm"
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+     "dim": 0,
+     "bright": 0,
+     "angle": 360,
+     "color": null,
+     "alpha": 1,
+     "animation": {
+      "speed": 5,
+      "intensity": 5,
+      "type": null,
+      "reverse": false
+     },
+     "coloration": 1,
+     "attenuation": 0.5,
+     "luminosity": 0.5,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     },
+     "negative": false,
+     "priority": 0
+    },
+    "texture": {
+     "src": "icons/svg/mystery-man.svg",
+     "tint": "#ffffff",
+     "scaleX": 1.2,
+     "scaleY": 1.2,
+     "anchorX": 0.5,
+     "anchorY": 0.5,
+     "fit": "contain",
+     "alphaThreshold": 0.75
+    },
+    "sight": {
+     "angle": 360,
+     "enabled": true,
+     "range": 30,
+     "brightness": 1,
+     "visionMode": "basic",
+     "color": null,
+     "attenuation": 0.1,
+     "saturation": 0,
+     "contrast": 0
+    },
+    "detectionModes": {},
+    "appendNumber": false,
+    "prependAdjective": false,
+    "occludable": {
+     "radius": 0
+    },
+    "ring": {
+     "enabled": false,
+     "colors": {
+      "ring": null,
+      "background": null
+     },
+     "effects": 1,
+     "subject": {
+      "scale": 1,
+      "texture": null
+     }
+    },
+    "turnMarker": {
+     "mode": 1,
+     "animation": null,
+     "src": null,
+     "disposition": false
+    },
+    "movementAction": null,
+    "depth": 2
+   },
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "folder": "5TFNiGSB6mvIaA50",
+   "name": "Masmorra - Desafio de Marah",
+   "navigation": false,
+   "thumb": null,
+   "width": 2533,
+   "height": 3332,
+   "padding": 0,
+   "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+   },
+   "grid": {
+    "type": 1,
+    "size": 64,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 1.5,
+    "units": "m"
+   },
+   "tokenVision": false,
+   "fog": {
+    "colors": {
+     "explored": null,
+     "unexplored": null
+    },
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+     "enabled": true,
+     "alpha": 0.5,
+     "bright": false,
+     "color": null,
+     "coloration": 1,
+     "luminosity": 0,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     }
+    },
+    "cycle": true,
+    "base": {
+     "hue": 0,
+     "intensity": 0,
+     "luminosity": 0,
+     "saturation": 0,
+     "shadows": 0
+    },
+    "dark": {
+     "hue": 0.7138888888888889,
+     "intensity": 0,
+     "luminosity": -0.25,
+     "saturation": 0,
+     "shadows": 0
+    }
+   },
+   "drawings": [],
+   "tokens": [],
+   "lights": [],
+   "notes": [],
+   "sounds": [],
+   "regions": [],
+   "tiles": [],
+   "walls": [],
+   "playlist": null,
+   "playlistSound": null,
+   "journal": null,
+   "journalEntryPage": null,
+   "weather": "",
+   "flags": {},
+   "navName": "",
+   "ownership": {
+    "default": 0
+   },
+   "shiftX": 0,
+   "shiftY": 0,
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "Masmorra - Desafio de Marah",
+     "background": {
+      "color": "#3d3846",
+      "src": "modules/libertacao-de-valkaria-t20/assets/desafio-06/mapas/masmorra.webp",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "elevation": {
+      "bottom": 0,
+      "top": null
+     },
+     "foreground": {
+      "src": null,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "fog": {
+      "src": null
+     },
+     "textures": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "fill",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0
+     },
+     "visibility": {
+      "levels": []
+     },
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ],
+   "initialLevel": "defaultLevel0000",
+   "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+   },
+   "templates": [],
+   "_id": "FOLfdmazE4OMp8c3",
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  }
+ ],
+ "journal": [
+  {
+   "_id": "h75J7wWKXdsyYi4Y",
+   "name": "Mapa numerado 1 (Mestre)",
+   "folder": "5aMnxmaJXDucuX2S",
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   },
+   "pages": [
+    {
+     "_id": "PAAlYxXJwV2aFBlT",
+     "name": "Mapa numerado 1 (Mestre)",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "image": {
+      "caption": ""
+     },
+     "text": {
+      "format": 1
+     },
+     "video": {
+      "controls": true,
+      "volume": 0.5
+     },
+     "src": "modules/libertacao-de-valkaria-t20/assets/desafio-06/handouts/mapa-numerado-1.webp",
+     "system": {},
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     },
+     "flags": {},
+     "_stats": {
+      "coreVersion": "14.369",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7"
+     }
+    }
+   ]
+  }
+ ],
+ "items": [],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "combats": [],
+ "folders": [
+  {
+   "_id": "yr4QGFPrzhppkt4p",
+   "name": "A Libertação de Valkaria",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "pTzwWT8NjRzrSvSO",
+   "name": "06 - Desafio de Marah",
+   "type": "Actor",
+   "folder": "yr4QGFPrzhppkt4p",
+   "sorting": "m",
+   "sort": 600000,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "NKcmPx02y3AmoLek",
+   "name": "A Libertação de Valkaria",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "5TFNiGSB6mvIaA50",
+   "name": "06 - Desafio de Marah",
+   "type": "Scene",
+   "folder": "NKcmPx02y3AmoLek",
+   "sorting": "m",
+   "sort": 600000,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "XPqHOgOjlBfkSOZh",
+   "name": "A Libertação de Valkaria",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  },
+  {
+   "_id": "5aMnxmaJXDucuX2S",
+   "name": "06 - Desafio de Marah",
+   "type": "JournalEntry",
+   "folder": "XPqHOgOjlBfkSOZh",
+   "sorting": "m",
+   "sort": 600000,
+   "color": "#6b0606",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7"
+   }
+  }
+ ],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7"
+ }
+}

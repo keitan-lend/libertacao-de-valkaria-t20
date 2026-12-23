@@ -245,6 +245,12 @@ for k, n in [('for', 'Força'), ('des', 'Destreza'), ('con', 'Constituição'), 
              ('sab', 'Sabedoria'), ('car', 'Carisma')]:
     effect(E['Nimb'], f'Caos: +2 {n} (1 PM)', [change(f'system.atributos.{k}.bonus', 2)], disabled=True)
 
+effect(E['Tauron'], 'Força do touro +4 (ataque)', [change('ataque', 4)], onuse=True, custo=2)
+effect(E['Tauron'], 'Força do touro: Atletismo +4', [P('atle', 4)], disabled=True)
+effect(E['Thwor'], 'Roda do Akzath: perícia +2', [change('system.modificadores.pericias.geral', 2)], disabled=True)
+effect(E['Glórienn'], 'Contra não elfos: perícias de Carisma +2',
+       [P(k, 2) for k in ('ades', 'atua', 'dipl', 'enga', 'inti', 'joga')], disabled=True)
+
 # armas naturais do Escolhido de Megalokk
 for nome_, dano in [('Cauda', 'impacto'), ('Chifres', 'perfuracao'), ('Mordida', 'perfuracao')]:
     a = arma(f'{nome_} (Escolhido de Megalokk)', 'Maça', esc,

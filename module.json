@@ -2,7 +2,7 @@
   "id": "libertacao-de-valkaria-t20",
   "title": "A Libertação de Valkaria (Tormenta20)",
   "description": "Recompensas e desafios da campanha A Libertação de Valkaria para o sistema Tormenta20. Não contém o texto da aventura: é necessário ter o livro.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "authors": [
     {
       "name": "keitan-lend",
@@ -62,5 +62,5 @@
   "url": "https://github.com/keitan-lend/libertacao-de-valkaria-t20",
   "bugs": "https://github.com/keitan-lend/libertacao-de-valkaria-t20/issues",
   "manifest": "https://github.com/keitan-lend/libertacao-de-valkaria-t20/releases/latest/download/module.json",
-  "download": "https://github.com/keitan-lend/libertacao-de-valkaria-t20/releases/download/v0.2.0/module.zip"
+  "download": "https://github.com/keitan-lend/libertacao-de-valkaria-t20/releases/download/v0.3.0/module.zip"
 }
