@@ -142,7 +142,7 @@
      "tesouro": "Dobro e 4 peças de couro de dragão (CD 28 para extrair; veja Tormenta20 , p. 312).",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Mordida +34 (3d12+25, 18), duas garras +33 (2d12+25, 18). Aura Aterradora Vontade CD 33 evita. Falso Amigo Magivocador mestre (veja Ameaças de Arton , página 327).",
+     "ataquescac": "Mordida +34 (3d12+25, 18), duas garras +33 (2d12+25, 18).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -2459,7 +2459,7 @@
      "tesouro": "Nenhum.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Adaga 2x +34 (1d6+14, 18, mais veneno) cauda +34 (1d6+15). Agarrar aprimorado (Livre) Cauda (teste +34).",
+     "ataquescac": "Adaga 2x +34 (1d6+14, 18, mais veneno) cauda +34 (1d6+15).",
      "movimento": "",
      "ataquesad": ""
     },

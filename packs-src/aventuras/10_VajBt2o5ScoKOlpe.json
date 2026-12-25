@@ -2374,7 +2374,7 @@
      "tesouro": "1d6 fragmentos de cristal (cada fragmento vale T$ 100 para fabricar um item cravejado de gemas).",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Espada longa +30 (2d10+25, 18) e machado de batalha +30 (2d10+25, x3). Imunidade a Magia Sathane é imune a efeitos mágicos, com as seguintes exceções: efeitos mágicos de eletricidade o deixam lento por 1d6 rodadas; efeitos mágicos de fogo removem a condição lento e curam 1 PV para cada 3 pontos de dano que causariam.",
+     "ataquescac": "Espada longa +30 (2d10+25, 18) e machado de batalha +30 (2d10+25, x3).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -3354,7 +3354,11 @@
    "effects": [],
    "folder": "LCYy7nJiGSvPNWgL",
    "sort": 200000,
-   "flags": {},
+   "flags": {
+    "tormenta20-correcoes": {
+     "intNula": true
+    }
+   },
    "ownership": {
     "default": 0
    },

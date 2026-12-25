@@ -139,7 +139,7 @@
      "tesouro": "Padrão.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Genkotsu +54 ( d6+ ).",
+     "ataquescac": "Genkotsu +54 (??d6+??).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -690,7 +690,7 @@
      "flags": {},
      "system": {
       "description": {
-       "value": "<section class=\"secret\">Genkotsu</section>",
+       "value": "<p>Dano ??d6+??. Role [[/r 1d20]] para definir ?? e depois role o dano (veja Realidade Alternativa).</p>",
        "unidentified": ""
       },
       "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
@@ -726,7 +726,7 @@
           ""
          ],
          [
-          null,
+          "",
           "",
           ""
          ]
@@ -3438,7 +3438,7 @@
      },
      "system": {
       "description": {
-       "value": "<p>Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de .</p>",
+       "value": "<p>Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ??. Rolar: [[/r 1d20]]</p>",
        "unidentified": ""
       },
       "tipo": "ability",

@@ -223,8 +223,8 @@
         "changes": [
           {
             "key": "criticoM",
-            "type": "multiply",
-            "value": 2,
+            "type": "add",
+            "value": -1,
             "phase": "initial",
             "priority": null
           }

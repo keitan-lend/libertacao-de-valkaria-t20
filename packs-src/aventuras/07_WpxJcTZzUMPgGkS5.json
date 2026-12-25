@@ -134,14 +134,14 @@
       "public": ""
      },
      "raca": "Morto-vivo",
-     "tipo": "mon",
+     "tipo": "mor",
      "divindade": "",
      "equipamento": "",
      "resistencias": "incorpóreo; resistência a magia +2",
      "tesouro": "Nenhum.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Toque espectral +15 (2d8+22 trevas). Aura Antinatural Animais em um raio de 9m podem perceber a presença antinatural de Hayasha. Eles não se aproximam voluntariamente e ficam apavorados caso sejam forçados, até deixarem a área de efeito.",
+     "ataquescac": "Toque espectral +15 (2d8+22 trevas).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -1298,7 +1298,7 @@
       "public": ""
      },
      "raca": "Morto-vivo",
-     "tipo": "mon",
+     "tipo": "mor",
      "divindade": "",
      "equipamento": "",
      "resistencias": "cura acelerada 5; redução de dano 10/luz",
@@ -3631,7 +3631,7 @@
       "public": ""
      },
      "raca": "Morto-vivo",
-     "tipo": "mon",
+     "tipo": "mor",
      "divindade": "",
      "equipamento": "",
      "resistencias": "incorpóreo; resistência a magia +2",
@@ -4867,7 +4867,7 @@
       "public": ""
      },
      "raca": "Morto-vivo",
-     "tipo": "hum",
+     "tipo": "mor",
      "divindade": "",
      "equipamento": "",
      "resistencias": "incorpóreo",
@@ -5910,7 +5910,7 @@
       "public": ""
      },
      "raca": "Morto-vivo",
-     "tipo": "hum",
+     "tipo": "mor",
      "divindade": "",
      "equipamento": "",
      "resistencias": "redução de corte, frio e perfuração 5",

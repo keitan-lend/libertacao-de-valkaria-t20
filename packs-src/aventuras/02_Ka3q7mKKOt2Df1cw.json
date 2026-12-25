@@ -1078,7 +1078,7 @@
      "tesouro": "Padrão.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Maça +7 (1d8+4). Covarde Demais… Chiisaku é um valentão. Quando acompanhado, recebe +5 em Intimidação e Vontade (já contabilizados). Sozinho, perde esses bônus e sofre penalidade de -5 em todos os testes. …Para Dar a Cara! Metade de todo dano de corte, impacto ou perfuração que Chiisaku sofre é transferido a um de seus aliados.",
+     "ataquescac": "Maça +7 (1d8+4).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -3188,7 +3188,7 @@
      "tesouro": "Nenhum.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Maça +7 (1d8+5, 19). Destruidor de Infiéis Contra devotos de outras divindades, Graordek causa um dado extra de dano e a CD de suas habilidades aumenta em +2.",
+     "ataquescac": "Maça +7 (1d8+5, 19).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -7712,7 +7712,7 @@
      "origem": "",
      "ataquescac": "Machado de batalha +9 (1d8+7, x3).",
      "movimento": "",
-     "ataquesad": "Adaga +9 (1d4+7, 19). Silencioso Demais… O ogro carrasco pode mover seu deslocamento completo sem penalidade em Furtividade. …e Bastante Mortal (Livre) Uma vez por cena, o ogro entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (mas ainda pode usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+     "ataquesad": "Adaga +9 (1d4+7, 19)."
     },
     "tracos": {
      "tamanho": "gra",
@@ -8990,7 +8990,7 @@
      "origem": "",
      "ataquescac": "Adaga +8 (1d4+3, 19).",
      "movimento": "",
-     "ataquesad": "Arco curto +8 (1d6+3, x3). Ataque Furtivo +1d6. Feroz Quando sofre dano, o orc ladino recebe +2 em testes de ataque e rolagens de dano até o fim do seu próximo turno."
+     "ataquesad": "Arco curto +8 (1d6+3, x3)."
     },
     "tracos": {
      "tamanho": "med",
@@ -10360,7 +10360,7 @@
      "tesouro": "Padrão.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Machado de batalha +10 (1d10+5, x3). Conspurcar Quando causa dano, Rornagar pode pagar 5 PV para mudar o tipo desse dano para trevas. Expurgo dos Elfos Contra elfos, Rornagar causa um dado extra de dano e a margem de ameaça de seus ataques aumenta em +1.",
+     "ataquescac": "Machado de batalha +10 (1d10+5, x3).",
      "movimento": "",
      "ataquesad": ""
     },

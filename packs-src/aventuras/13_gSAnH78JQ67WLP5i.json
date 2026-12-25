@@ -142,7 +142,7 @@
      "tesouro": "Dobro e 4 peças de couro de dragão (CD 28 para extrair; veja Tormenta20 , p. 312).",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Mordida +33 (3d12+25, 18) e duas garras +33 (2d12+25, 18). Aura Aterradora Vontade CD 32 evita.",
+     "ataquescac": "Mordida +33 (3d12+25, 18) e duas garras +33 (2d12+25, 18).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -4152,7 +4152,7 @@
      "tesouro": "Padrão.",
      "role": "solo",
      "origem": "",
-     "ataquescac": "Tridente x2 +28 (1d10+15, x3). Emboscar O elfo-do-mar caçador pode executar uma ação padrão adicional em seu primeiro turno de combate.",
+     "ataquescac": "Tridente x2 +28 (1d10+15, x3).",
      "movimento": "",
      "ataquesad": ""
     },
@@ -6204,7 +6204,7 @@
     },
     {
      "_id": "9GNX1q7a8pxCTMxF",
-     "name": "Adaga Mental*",
+     "name": "Adaga Mental",
      "type": "magia",
      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
      "effects": [
@@ -6465,7 +6465,7 @@
       "resistencia": {
        "pericia": "",
        "atributo": "int",
-       "bonus": 0,
+       "bonus": 2,
        "txt": "Vontade parcial"
       },
       "rolls": [
@@ -6513,7 +6513,7 @@
     },
     {
      "_id": "lBcp27bq3XbChZFn",
-     "name": "Comando*",
+     "name": "Comando",
      "type": "magia",
      "img": "systems/tormenta20/icons/magias/comando.webp",
      "effects": [
@@ -6715,7 +6715,7 @@
       "resistencia": {
        "pericia": "",
        "atributo": "sab",
-       "bonus": 0,
+       "bonus": 2,
        "txt": "Vontade anula"
       },
       "rolls": [],
@@ -7243,7 +7243,7 @@
     },
     {
      "_id": "EkcK6anx6rlBKv4c",
-     "name": "Sono*",
+     "name": "Sono",
      "type": "magia",
      "img": "systems/tormenta20/icons/magias/sono.webp",
      "effects": [
@@ -7504,7 +7504,7 @@
       "resistencia": {
        "pericia": "",
        "atributo": "int",
-       "bonus": 0,
+       "bonus": 2,
        "txt": "Vontade parcial"
       },
       "rolls": [],

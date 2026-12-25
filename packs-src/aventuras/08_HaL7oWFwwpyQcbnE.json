@@ -5844,7 +5844,11 @@
    "effects": [],
    "folder": "mqTDrAlhEyXUOPBc",
    "sort": 400000,
-   "flags": {},
+   "flags": {
+    "tormenta20-correcoes": {
+     "intNula": true
+    }
+   },
    "ownership": {
     "default": 0
    },

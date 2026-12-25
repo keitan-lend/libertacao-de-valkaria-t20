@@ -1010,7 +1010,11 @@
    "effects": [],
    "folder": "0t4GoppEtdd1JVEO",
    "sort": 100000,
-   "flags": {},
+   "flags": {
+    "tormenta20-correcoes": {
+     "intNula": true
+    }
+   },
    "ownership": {
     "default": 0
    },
@@ -2016,7 +2020,11 @@
    "effects": [],
    "folder": "0t4GoppEtdd1JVEO",
    "sort": 200000,
-   "flags": {},
+   "flags": {
+    "tormenta20-correcoes": {
+     "intNula": true
+    }
+   },
    "ownership": {
     "default": 0
    },
@@ -3056,7 +3064,11 @@
    "effects": [],
    "folder": "0t4GoppEtdd1JVEO",
    "sort": 300000,
-   "flags": {},
+   "flags": {
+    "tormenta20-correcoes": {
+     "intNula": true
+    }
+   },
    "ownership": {
     "default": 0
    },

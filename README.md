@@ -17,7 +17,7 @@ Em **Add-on Modules → Install Module**, cole no campo **Manifest URL**:
 https://github.com/keitan-lend/libertacao-de-valkaria-t20/releases/latest/download/module.json
 ```
 
-## Conteúdo (versão 0.3.0)
+## Conteúdo (versão 0.3.1)
 
 | Compêndio | Conteúdo |
 |---|---|
@@ -27,7 +27,7 @@ https://github.com/keitan-lend/libertacao-de-valkaria-t20/releases/latest/downlo
 ## Publicar uma versão
 
 ```
-git tag v0.3.0
+git tag v0.3.1
 git push --tags
 ```
 

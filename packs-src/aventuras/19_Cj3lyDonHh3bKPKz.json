@@ -2826,7 +2826,7 @@
     },
     {
      "_id": "11aGPYatj2zfA3DN",
-     "name": "Enfeitiçar*",
+     "name": "Enfeitiçar",
      "type": "magia",
      "img": "systems/tormenta20/icons/magias/enfeiticar.webp",
      "effects": [
@@ -3144,7 +3144,7 @@
       "resistencia": {
        "pericia": "",
        "atributo": "int",
-       "bonus": 0,
+       "bonus": 2,
        "txt": "Vontade anula"
       },
       "rolls": [],
@@ -3808,7 +3808,7 @@
     },
     {
      "_id": "NxXGAcWa7XgRzeO3",
-     "name": "Marca da Obediência*",
+     "name": "Marca da Obediência",
      "type": "magia",
      "img": "systems/tormenta20/icons/magias/marca-da-obediencia.webp",
      "effects": [
@@ -4010,7 +4010,7 @@
       "resistencia": {
        "pericia": "",
        "atributo": "sab",
-       "bonus": 0,
+       "bonus": 2,
        "txt": "Vontade anula"
       },
       "rolls": [],
@@ -4040,7 +4040,7 @@
     },
     {
      "_id": "rCAfxS6iVOUb8Ljh",
-     "name": "Marionete*",
+     "name": "Marionete",
      "type": "magia",
      "img": "systems/tormenta20/icons/magias/marionete.webp",
      "effects": [
@@ -4132,7 +4132,7 @@
       "resistencia": {
        "pericia": "",
        "atributo": "int",
-       "bonus": 0,
+       "bonus": 2,
        "txt": "Fortitude anula"
       },
       "rolls": [],

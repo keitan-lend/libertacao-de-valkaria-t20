@@ -306,6 +306,10 @@ for rot, base_, extra in [('Espada Longa Flamejante', 'Espada longa', 'Flamejant
         base_ = next(k for k in ITEMS if k.lower() == base_.lower())
     arma(f'Desbravador ({rot})', base_, arm, desc, 182, BASE + [extra])
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'dev'))
+import ajustes
+for doc in docs: ajustes.ajusta_item(doc)
+
 for f in OUT.glob('*.json'): f.unlink()
 for doc in docs:
     slug = re.sub(r'[^a-z0-9]+', '-', doc['name'].lower()).strip('-')

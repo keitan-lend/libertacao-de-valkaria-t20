@@ -12,7 +12,7 @@ from scipy import ndimage
 
 PDF, MAPS, SYS = map(os.path.abspath, sys.argv[1:4])
 DEV = Path(__file__).resolve().parent; ROOT = DEV.parent.parent; sys.path.insert(0, str(DEV))
-import blocos, fichas_pdf as F, efeitos
+import blocos, fichas_pdf as F, efeitos, ajustes
 Image.MAX_IMAGE_PIXELS = None
 MOD = 'libertacao-de-valkaria-t20'; TITLE = 'A Libertação de Valkaria'
 
@@ -261,6 +261,7 @@ for n in SO:
     for chave, mon in AMEACAS.items():
         if chave not in proprios and re.search(rf'\b{re.escape(mon["name"])}s?\b[^.()]{{0,20}}\((?:veja )?(?:Tormenta20|T20|p\.)', texto, re.I) and chave not in ('bandido', 'dragão adulto', 'hidra', 'lagash'):
             atores.append(copy.deepcopy(mon))
+    for a in atores: ajustes.ajusta_ator(a)
     for k, a in enumerate(atores):
         renova(a, f'ator:{n}:{a["name"]}'); a['folder'] = fid['Actor']; a['sort'] = (k + 1) * 100000
 
